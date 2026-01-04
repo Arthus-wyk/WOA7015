@@ -1,0 +1,1298 @@
+,IMAGEID,QUESTION,ANSWER,A_TYPE
+0,./VQA_RAD Image Folder/synpic54610.jpg,Are regions of the brain infarcted?,Yes,CLOSED
+1,./VQA_RAD Image Folder/synpic29265.jpg,Are the lungs normal appearing?,No,CLOSED
+2,./VQA_RAD Image Folder/synpic29265.jpg,Is there evidence of a pneumothorax,No,CLOSED
+4,./VQA_RAD Image Folder/synpic29265.jpg,Is this a MRI of the chest?,no,CLOSED
+6,./VQA_RAD Image Folder/synpic28602.jpg,Is the trachea midline?,yes,CLOSED
+7,./VQA_RAD Image Folder/synpic28602.jpg,Is there evidence of an aortic aneurysm?,No,CLOSED
+9,./VQA_RAD Image Folder/synpic28602.jpg,Is there blunting of the costovertebral angles?,No,CLOSED
+10,./VQA_RAD Image Folder/synpic42202.jpg,Is there evidence of an aortic aneurysm?,yes,CLOSED
+12,./VQA_RAD Image Folder/synpic29265.jpg,Is there airspace consolidation on the left side?,Yes,CLOSED
+13,./VQA_RAD Image Folder/synpic54610.jpg,Is this an axial plane?,yes,CLOSED
+15,./VQA_RAD Image Folder/synpic42202.jpg,Is there a pneumothorax?,no,CLOSED
+18,./VQA_RAD Image Folder/synpic29265.jpg,Is there a fracture?,no,CLOSED
+20,./VQA_RAD Image Folder/synpic39460.jpg,Is there swelling of the grey matter?,yes,CLOSED
+21,./VQA_RAD Image Folder/synpic54610.jpg,Is there vascular pathology in this image?,yes,CLOSED
+22,./VQA_RAD Image Folder/synpic28602.jpg,Is this an anterior posterior image?,no,CLOSED
+23,./VQA_RAD Image Folder/synpic42202.jpg,Is there cardiomyopathy?,yes,CLOSED
+24,./VQA_RAD Image Folder/synpic39460.jpg,Is this the brain?,yes,CLOSED
+25,./VQA_RAD Image Folder/synpic29265.jpg,Is there air under the diaphragm?,No,CLOSED
+27,./VQA_RAD Image Folder/synpic39460.jpg,Is this a CT image?,no,CLOSED
+28,./VQA_RAD Image Folder/synpic42202.jpg,Is this an anterior-posterior image,no,CLOSED
+30,./VQA_RAD Image Folder/synpic39460.jpg,Is there a skull fracture pictured?,No,CLOSED
+31,./VQA_RAD Image Folder/synpic21776.jpg,Are >12 ribs present in the image?,Yes,CLOSED
+32,./VQA_RAD Image Folder/synpic21776.jpg,does this represent adequate inspiratory effort?,Yes,CLOSED
+33,./VQA_RAD Image Folder/synpic25821.jpg,Is there a rib fracture?,No,CLOSED
+34,./VQA_RAD Image Folder/synpic25821.jpg,Is there evidence of any fractures of the ribs?,No,CLOSED
+35,./VQA_RAD Image Folder/synpic25821.jpg,Is there any intraparenchymal abnormalities in the lung fields?,No,CLOSED
+36,./VQA_RAD Image Folder/synpic25821.jpg,Is there evidence of any abnormalities of the lung parenchyma?,No,CLOSED
+37,./VQA_RAD Image Folder/synpic26158.jpg,was the arterial contrast phase selected?,yes,CLOSED
+38,./VQA_RAD Image Folder/synpic26158.jpg,does this plane of section include the gastric cardia?,yes,CLOSED
+39,./VQA_RAD Image Folder/synpic34515.jpg,Is there evidence of small bowel obstruction on this image?,Yes,CLOSED
+40,./VQA_RAD Image Folder/synpic34515.jpg,Is there small bowel thickening present?,Yes,CLOSED
+41,./VQA_RAD Image Folder/synpic40272.jpg,was the patient positioned appropriately 	without tilting?,yes,CLOSED
+42,./VQA_RAD Image Folder/synpic21776.jpg,was this taken with good x ray penetration,yes,CLOSED
+43,./VQA_RAD Image Folder/synpic34713.jpg,Are the common ileac arteries and veins patent in this section?,Yes,CLOSED
+44,./VQA_RAD Image Folder/synpic34713.jpg,Are the common iliac vasculature open?,Yes,CLOSED
+45,./VQA_RAD Image Folder/synpic19605.jpg,Is the spleen normal size?,Yes,CLOSED
+46,./VQA_RAD Image Folder/synpic19605.jpg,Is the size of the spleen normal?,Yes,CLOSED
+47,./VQA_RAD Image Folder/synpic39086.jpg,Are there air fluid levels present in the small bowel?,yes,CLOSED
+48,./VQA_RAD Image Folder/synpic39086.jpg,is there contrast material showing air-fluid levels in the small bowel,yes,CLOSED
+49,./VQA_RAD Image Folder/synpic55245.jpg,Is/Are the mass located near/in the mid brain?,Yes,CLOSED
+50,./VQA_RAD Image Folder/synpic55245.jpg,Is the mass compressing the mid brain on this section?,Yes,CLOSED
+51,./VQA_RAD Image Folder/synpic55245.jpg,Is the mass pushing on the midbrain structures?,Yes,CLOSED
+52,./VQA_RAD Image Folder/synpic50962.jpg,Are brain structures shifted across the midline?,no,CLOSED
+53,./VQA_RAD Image Folder/synpic50962.jpg,is there a midline shift of the cerebral parenchyma?,no,CLOSED
+54,./VQA_RAD Image Folder/synpic22967.jpg,Is the gallbladder large in size?,No,CLOSED
+55,./VQA_RAD Image Folder/synpic22967.jpg,Is the gallbladder distended?,No,CLOSED
+56,./VQA_RAD Image Folder/synpic25821.jpg,Are there >8 ribs shown in this image?,Yes,CLOSED
+57,./VQA_RAD Image Folder/synpic25821.jpg,Are there at least 8 ribs visible for good inspiratory effort?,Yes,CLOSED
+58,./VQA_RAD Image Folder/synpic34947.jpg,is this an image of the cerebellum,yes,CLOSED
+59,./VQA_RAD Image Folder/synpic50962.jpg,Is this a transverse section?,yes,CLOSED
+60,./VQA_RAD Image Folder/synpic34515.jpg,Is the patient's vertebral body indicative of normal aging?,Yes,CLOSED
+61,./VQA_RAD Image Folder/synpic34515.jpg,any observed degenerative changes in the vertebral body?,no,CLOSED
+62,./VQA_RAD Image Folder/synpic25534.jpg,is the small bowel appropriately identified with GI contrast?,Yes,CLOSED
+63,./VQA_RAD Image Folder/synpic25534.jpg,Is there a small bowel obstruction?,Yes,CLOSED
+64,./VQA_RAD Image Folder/synpic30324.jpg,Is there evidence of herniation of the small bowel into the abdominal wall?,No,CLOSED
+65,./VQA_RAD Image Folder/synpic30324.jpg,Is there evidence of an abdominal hernia?,No,CLOSED
+66,./VQA_RAD Image Folder/synpic39088.jpg,Are there air-fluid levels present on this CT radiograph?,Yes,CLOSED
+67,./VQA_RAD Image Folder/synpic39088.jpg,Is there evidence of air fluid levels in the patient's bowel?,Yes,CLOSED
+68,./VQA_RAD Image Folder/synpic55245.jpg,Have brain structures crossed the midline of the brain?,Yes,CLOSED
+69,./VQA_RAD Image Folder/synpic55245.jpg,Is there evidence of midlight shift of structures on this MRI?,Yes,CLOSED
+70,./VQA_RAD Image Folder/synpic21776.jpg,was this taken in PA position?,yes,CLOSED
+71,./VQA_RAD Image Folder/synpic34713.jpg,Is there evidence of air in the peritoneum?,Yes,CLOSED
+72,./VQA_RAD Image Folder/synpic34713.jpg,Is there air in the peritoneal cavity?,Yes,CLOSED
+73,./VQA_RAD Image Folder/synpic42245.jpg,Are the hilar soft tissue densities symmetric?,no,CLOSED
+74,./VQA_RAD Image Folder/synpic42245.jpg,Are the soft tissue densities in the left hilum equivalent in size to the soft tissue densities in the right hilum?,no,CLOSED
+75,./VQA_RAD Image Folder/synpic16174.jpg,Is the descending aortic silhouette of normal contour?,Yes,CLOSED
+76,./VQA_RAD Image Folder/synpic16174.jpg,Is the descending aortic silhouette of normal contour and size?,Yes,CLOSED
+77,./VQA_RAD Image Folder/synpic16174.jpg,Is there tortuosity of the descending aorta?,Yes,CLOSED
+78,./VQA_RAD Image Folder/synpic16174.jpg,Is the descending aortic silhouette of normal size?,Yes,CLOSED
+79,./VQA_RAD Image Folder/synpic16174.jpg,Is the descending aortic silhouette of normal size?,Yes,CLOSED
+80,./VQA_RAD Image Folder/synpic34947.jpg,are the vertebral arteries patent in this section?,Yes,CLOSED
+81,./VQA_RAD Image Folder/synpic34947.jpg,Are the vertebral arteries in view?,Yes,CLOSED
+82,./VQA_RAD Image Folder/synpic39086.jpg,Are there hyper attenuating material along the aortic walls?,yes,CLOSED
+83,./VQA_RAD Image Folder/synpic39086.jpg,are there calcifications present on the abdominal aorta?,yes,CLOSED
+84,./VQA_RAD Image Folder/synpic26925.jpg,Is the vertebro-basilar arterial network viewed in this section?,Yes,CLOSED
+85,./VQA_RAD Image Folder/synpic26925.jpg,Is the vertebral artery/basilar artery located in this image?,Yes,CLOSED
+86,./VQA_RAD Image Folder/synpic39757.jpg,Is there blurring of the grey-white matter junctions in the right temporal lobe?,Yes,CLOSED
+87,./VQA_RAD Image Folder/synpic39757.jpg,Is there no definitive border between the grey matter and white matter in the right temporal lobe?,Yes,CLOSED
+88,./VQA_RAD Image Folder/synpic26158.jpg,is there evidence of portal venous congestion?,no,CLOSED
+89,./VQA_RAD Image Folder/synpic26158.jpg,Is the portal vein engorged?,no,CLOSED
+90,./VQA_RAD Image Folder/synpic34947.jpg,is the plane of section transverse?,yes,CLOSED
+91,./VQA_RAD Image Folder/synpic19605.jpg,Is the liver parenchyma normal?,Yes,CLOSED
+92,./VQA_RAD Image Folder/synpic19605.jpg,Is the liver parenchyma homogenous?,Yes,CLOSED
+93,./VQA_RAD Image Folder/synpic19605.jpg,Is there no evidence of any hypo- or hyperattenuations located in the liver?,Yes,CLOSED
+94,./VQA_RAD Image Folder/synpic19605.jpg,Is the liver parenchyma homogenous and normal?,Yes,CLOSED
+95,./VQA_RAD Image Folder/synpic40272.jpg,was this chest x ray taken in PA format?,yes,CLOSED
+96,./VQA_RAD Image Folder/synpic22967.jpg,Is the stomach thickening regular and uniform or ragged/asymmetrical?,Asymmetric,CLOSED
+97,./VQA_RAD Image Folder/synpic22967.jpg,Is the stomach wall thickening symmetric or asymmetric?,Asymmetric,CLOSED
+98,./VQA_RAD Image Folder/synpic26158.jpg,Is there evidence of ectopic tissue present in surrounding organs?,no,CLOSED
+99,./VQA_RAD Image Folder/synpic26158.jpg,Is there evidence of metastatic tissue on organs surrounding the liver?,no,CLOSED
+100,./VQA_RAD Image Folder/synpic21776.jpg,Are lung opacities noted?,No,CLOSED
+101,./VQA_RAD Image Folder/synpic21776.jpg,is there evidence of intraparenchymal lung nodules?,No,CLOSED
+102,./VQA_RAD Image Folder/synpic30324.jpg,Does this patient have evidence of pneumoperitoneum?,No,CLOSED
+103,./VQA_RAD Image Folder/synpic30324.jpg,Is there evidence of air in the peritoneal cavity?,No,CLOSED
+104,./VQA_RAD Image Folder/synpic16174.jpg,Is the cardiac silhouette less than half the diameter of the diaphragm?,Yes,CLOSED
+105,./VQA_RAD Image Folder/synpic16174.jpg,Is the cardiac silhouette within normal size limits?,Yes,CLOSED
+106,./VQA_RAD Image Folder/synpic39757.jpg,Are there calcifications in the cerebral arteries?,Yes,CLOSED
+107,./VQA_RAD Image Folder/synpic39757.jpg,Is there evidence of calcifications in the cerebral arteries?,Yes,CLOSED
+108,./VQA_RAD Image Folder/synpic52767.jpg,Is there evidence of a right apical pneumothorax on this chest x-ray?,Yes,CLOSED
+109,./VQA_RAD Image Folder/synpic52767.jpg,Is a pneumothorax present near the right lung field?,Yes,CLOSED
+110,./VQA_RAD Image Folder/synpic22286.jpg,Are the branches of the superior mesenteric arteries filled with contrast?,Yes,CLOSED
+111,./VQA_RAD Image Folder/synpic22286.jpg,Are the branches of the superior mesenteric arteries hyper attenuated?,Yes,CLOSED
+112,./VQA_RAD Image Folder/synpic21776.jpg,Is there narrowing of the cardiac contour?,Yes,CLOSED
+113,./VQA_RAD Image Folder/synpic21776.jpg,is the cardiac silhouette small/stretched,Yes,CLOSED
+114,./VQA_RAD Image Folder/synpic42245.jpg,Are there any fractures in any of the ribs?,No,CLOSED
+115,./VQA_RAD Image Folder/synpic42245.jpg,Are any of the patient's ribs fractured?,No,CLOSED
+116,./VQA_RAD Image Folder/synpic40272.jpg,is there evidence of pulmonary edema?,no,CLOSED
+117,./VQA_RAD Image Folder/synpic40272.jpg,Is there enlargement of the pulmonary vasculature?,no,CLOSED
+118,./VQA_RAD Image Folder/synpic30324.jpg,Is there evidence of fluid in the peritoneal cavity?,No,CLOSED
+119,./VQA_RAD Image Folder/synpic30324.jpg,Is there evidence of ascites?,No,CLOSED
+120,./VQA_RAD Image Folder/synpic25534.jpg,Has the small bowel perforated?,No,CLOSED
+121,./VQA_RAD Image Folder/synpic25534.jpg,is there evidence of pneumoperitoneum?,Yes,CLOSED
+122,./VQA_RAD Image Folder/synpic39086.jpg,Is this the small bowel on this image?,yes,CLOSED
+123,./VQA_RAD Image Folder/synpic52767.jpg,Is the cardiac contour normal?,Yes,CLOSED
+124,./VQA_RAD Image Folder/synpic52767.jpg,Is the cardiac silhouette less than half the lateral diameter of the chest wall?,Yes,CLOSED
+125,./VQA_RAD Image Folder/synpic34515.jpg,Are feces located in the colon?,yes,CLOSED
+126,./VQA_RAD Image Folder/synpic34515.jpg,Is there stool in the colon?,yes,CLOSED
+127,./VQA_RAD Image Folder/synpic55245.jpg,Do the left and right middle cerebral arteries appear patent on this section?,Yes,CLOSED
+128,./VQA_RAD Image Folder/synpic55245.jpg,Is the left and right MCA present?,Yes,CLOSED
+129,./VQA_RAD Image Folder/synpic50962.jpg,Is this a T2 weighted image?,Yes,CLOSED
+130,./VQA_RAD Image Folder/synpic26925.jpg,Is the lesion causing significant brainstem herniation?,No,CLOSED
+131,./VQA_RAD Image Folder/synpic26925.jpg,Is there herniation of the brainstem secondary to the lesion,No,CLOSED
+132,./VQA_RAD Image Folder/synpic40272.jpg,is it difficult to delineate the left costophrenic angle?,yes,CLOSED
+133,./VQA_RAD Image Folder/synpic40272.jpg,Is there blunting of the left costophrenic angle?,yes,CLOSED
+134,./VQA_RAD Image Folder/synpic50962.jpg,Are structures associated with the midbrain located in this image?,yes,CLOSED
+135,./VQA_RAD Image Folder/synpic50962.jpg,Is the midbrain identified in this section?,yes,CLOSED
+136,./VQA_RAD Image Folder/synpic33422.jpg,Is there a left apical pneumothorax?,Yes,CLOSED
+137,./VQA_RAD Image Folder/synpic33422.jpg,Is the outline of visceral pleura visible in the upper left lung field?,Yes,CLOSED
+138,./VQA_RAD Image Folder/synpic22967.jpg,Are there more than 5 enlarged (>1 cm) lymph nodes around the stomach,Yes,CLOSED
+139,./VQA_RAD Image Folder/synpic22967.jpg,Are there >5 lymph nodes located near the stomach?,Yes,CLOSED
+140,./VQA_RAD Image Folder/synpic22286.jpg,Does the gallbladder appear distended?,Yes,CLOSED
+141,./VQA_RAD Image Folder/synpic22286.jpg,Is the gallbladder enlarged?,Yes,CLOSED
+142,./VQA_RAD Image Folder/synpic39086.jpg,Is this image plane taken inferior to the liver?,yes,CLOSED
+143,./VQA_RAD Image Folder/synpic34947.jpg,is there any shift of midline structures visible in this section?,no,CLOSED
+144,./VQA_RAD Image Folder/synpic34947.jpg,Is there shifting of structures across the middle?,no,CLOSED
+145,./VQA_RAD Image Folder/synpic25534.jpg,is there slight dilation of the right renal pelvis?,yes,CLOSED
+146,./VQA_RAD Image Folder/synpic25534.jpg,Is there enlargement of the right renal pelvis?,yes,CLOSED
+147,./VQA_RAD Image Folder/synpic39086.jpg,Is there evidence of a small bowel obstruction with perforated viscus on this CT?,yes,CLOSED
+148,./VQA_RAD Image Folder/synpic39086.jpg,Is there evidence of a pneumoperitoneum secondary to a perforation?,yes,CLOSED
+149,./VQA_RAD Image Folder/synpic39757.jpg,Is there edema in the patient's right temporal lobe?,Yes,CLOSED
+150,./VQA_RAD Image Folder/synpic39757.jpg,Is there evidence of cytotoxic edema in the right temporal lobe?,Yes,CLOSED
+151,./VQA_RAD Image Folder/synpic26925.jpg,Does the mass have a smooth appearing border?,Yes,CLOSED
+152,./VQA_RAD Image Folder/synpic26925.jpg,Is the mass well-defined?,Yes,CLOSED
+153,./VQA_RAD Image Folder/synpic34713.jpg,Is there contrast in the colonic lumen?,Yes,CLOSED
+154,./VQA_RAD Image Folder/synpic34713.jpg,Was the patient given oral contrast?,Yes,CLOSED
+155,./VQA_RAD Image Folder/synpic19605.jpg,Is the celiac trunk visualized and patent?,Yes,CLOSED
+156,./VQA_RAD Image Folder/synpic19605.jpg,Is the celiac trunk visualized?,Yes,CLOSED
+157,./VQA_RAD Image Folder/synpic19605.jpg,Is the celiac trunk patent?,Yes,CLOSED
+158,./VQA_RAD Image Folder/synpic19605.jpg,Is the celiac trunk able to be visualized in this patient and is it open?,Yes,CLOSED
+159,./VQA_RAD Image Folder/synpic19605.jpg,Is the celiac trunk able to be visualized in this patient?,Yes,CLOSED
+160,./VQA_RAD Image Folder/synpic19605.jpg,Is the celiac trunk open?,Yes,CLOSED
+161,./VQA_RAD Image Folder/synpic33422.jpg,Has the midline of the mediastinum shifted?,No,CLOSED
+162,./VQA_RAD Image Folder/synpic33422.jpg,Is there a mediastinal shift?,No,CLOSED
+163,./VQA_RAD Image Folder/synpic34947.jpg,was this image taken without motion artifact,yes,CLOSED
+164,./VQA_RAD Image Folder/synpic39086.jpg,was this image taken with patient in symmetrical supine position?,yes,CLOSED
+165,./VQA_RAD Image Folder/synpic40272.jpg,Is the left lung field more radioopaque than the right side?,yes,CLOSED
+166,./VQA_RAD Image Folder/synpic40272.jpg,Is the left lung field more white?,yes,CLOSED
+167,./VQA_RAD Image Folder/synpic50962.jpg,Is this an image of the right and left temporal lobes?,Yes,CLOSED
+168,./VQA_RAD Image Folder/synpic26158.jpg,Are the liver 	splee n	stomac h	and esophagus all visualized in this image?,yes,CLOSED
+169,./VQA_RAD Image Folder/synpic39088.jpg,Does the GI contrast hi-light the small bowel?,Yes,CLOSED
+170,./VQA_RAD Image Folder/synpic39088.jpg,Is there oral contrast in the patient's small bowel?,Yes,CLOSED
+171,./VQA_RAD Image Folder/synpic39088.jpg,Is there enlargement of the abdominal aorta on this image?,No,CLOSED
+172,./VQA_RAD Image Folder/synpic39088.jpg,Is the abdominal aorta large in size?,No,CLOSED
+173,./VQA_RAD Image Folder/synpic42245.jpg,Are the costophrenic angles sharp?,yes,CLOSED
+174,./VQA_RAD Image Folder/synpic42245.jpg,Is there no evidence of blunting of the costophrenic angles?,yes,CLOSED
+175,./VQA_RAD Image Folder/synpic21776.jpg,is the lung parenchyma well visualized?,yes,CLOSED
+176,./VQA_RAD Image Folder/synpic34947.jpg,Has the brainstem herniated?,no,CLOSED
+177,./VQA_RAD Image Folder/synpic34947.jpg,is there evidence of brainstem herniation in this section,no,CLOSED
+178,./VQA_RAD Image Folder/synpic40272.jpg,are the heart and lungs displayed well in this film,yes,CLOSED
+179,./VQA_RAD Image Folder/synpic33889.jpg,Is the liver normal?,No,CLOSED
+180,./VQA_RAD Image Folder/synpic33889.jpg,Is this a typical liver?,No,CLOSED
+185,./VQA_RAD Image Folder/synpic31400.jpg,Is this in the posterior anterior plane?,yes,CLOSED
+186,./VQA_RAD Image Folder/synpic31400.jpg,Any abnormal findings in the lower lung fields?,no,CLOSED
+187,./VQA_RAD Image Folder/synpic31400.jpg,Are the lower lung fields normal?,yes,CLOSED
+188,./VQA_RAD Image Folder/synpic21734.jpg,Is the mass loculated?,Yes,CLOSED
+189,./VQA_RAD Image Folder/synpic21734.jpg,Is there a loculated pancreatic mass?,Yes,CLOSED
+193,./VQA_RAD Image Folder/synpic45162.jpg,Are there gallstones?,yes,CLOSED
+194,./VQA_RAD Image Folder/synpic45162.jpg,Are gallstones present?,yes,CLOSED
+195,./VQA_RAD Image Folder/synpic32933.jpg,Is the left hemidiaphragm normal?,Yes,CLOSED
+196,./VQA_RAD Image Folder/synpic32933.jpg,Is the left hemidiaphragm normal?,Yes,CLOSED
+197,./VQA_RAD Image Folder/synpic49914.jpg,Is this a chest x-ray?,yes,CLOSED
+200,./VQA_RAD Image Folder/synpic29219.jpg,Is the image of the gastrointestinal system?,yes,CLOSED
+201,./VQA_RAD Image Folder/synpic57368.jpg,Are there abnormal findings on this image?,Yes,CLOSED
+202,./VQA_RAD Image Folder/synpic57368.jpg,Is this brain scan normal?,No,CLOSED
+203,./VQA_RAD Image Folder/synpic46720.jpg,Is the brain tissue ischemic?,Yes,CLOSED
+204,./VQA_RAD Image Folder/synpic46720.jpg,Is there atrophy of the brain?,Yes,CLOSED
+206,./VQA_RAD Image Folder/synpic55948.jpg,Is the abnormality focal or diffuse?,Diffuse,CLOSED
+208,./VQA_RAD Image Folder/synpic21734.jpg,Is there evidence of calcification in the mass?,Yes,CLOSED
+209,./VQA_RAD Image Folder/synpic21734.jpg,Is the mass calcified?,Yes,CLOSED
+211,./VQA_RAD Image Folder/synpic56799.jpg,Is this a normal image?,No,CLOSED
+212,./VQA_RAD Image Folder/synpic56799.jpg,Is the brain scan normal?,No,CLOSED
+217,./VQA_RAD Image Folder/synpic23130.jpg,Is the abnormality hyper dense or hypo dense?,Hypodense,CLOSED
+228,./VQA_RAD Image Folder/synpic18461.jpg,Is this a lateral film?,no,CLOSED
+232,./VQA_RAD Image Folder/synpic59356.jpg,Is there an abnormal lesion?,Yes,CLOSED
+233,./VQA_RAD Image Folder/synpic59356.jpg,Is there a mass?,Yes,CLOSED
+237,./VQA_RAD Image Folder/synpic49914.jpg,Is this a study of the chest?,yes,CLOSED
+240,./VQA_RAD Image Folder/synpic21044.jpg,Is the hila normal or enlarged?,Enlarged,CLOSED
+243,./VQA_RAD Image Folder/synpic40464.jpg,Are there multiple or just 1 metastatic focus?,one,CLOSED
+246,./VQA_RAD Image Folder/synpic23130.jpg,Is the liver normal?,No,CLOSED
+247,./VQA_RAD Image Folder/synpic23130.jpg,Is this a normal image?,No,CLOSED
+248,./VQA_RAD Image Folder/synpic18461.jpg,Are the lungs normal?,No,CLOSED
+249,./VQA_RAD Image Folder/synpic18461.jpg,Is the chest x-ray normal?,No,CLOSED
+257,./VQA_RAD Image Folder/synpic27013.jpg,Is the mass enhancing?,No,CLOSED
+258,./VQA_RAD Image Folder/synpic49914.jpg,Are the lungs normal?,No,CLOSED
+259,./VQA_RAD Image Folder/synpic49914.jpg,Is the image study normal?,No,CLOSED
+261,./VQA_RAD Image Folder/synpic57368.jpg,Are the lesions ring-enhancing?,Yes,CLOSED
+270,./VQA_RAD Image Folder/synpic54823.jpg,Is there a pelvic fracture?,No,CLOSED
+271,./VQA_RAD Image Folder/synpic33889.jpg,Is this a study of the brain?,no,CLOSED
+276,./VQA_RAD Image Folder/synpic45162.jpg,Did the patient have a cholecystectomy?,Yes,CLOSED
+277,./VQA_RAD Image Folder/synpic45162.jpg,Has the gallbladder been removed?,Yes,CLOSED
+281,./VQA_RAD Image Folder/synpic51709.jpg,Is there evidence of enhancement?,Yes,CLOSED
+282,./VQA_RAD Image Folder/synpic51709.jpg,Is the lesion enhancing?,Yes,CLOSED
+283,./VQA_RAD Image Folder/synpic29219.jpg,Is there contrast given?,yes,CLOSED
+284,./VQA_RAD Image Folder/synpic33889.jpg,Is this a CT scan?,yes,CLOSED
+288,./VQA_RAD Image Folder/synpic28695.jpg,Is the mass calcified?,Yes,CLOSED
+289,./VQA_RAD Image Folder/synpic29219.jpg,Are there 2 kidneys?,Yes,CLOSED
+290,./VQA_RAD Image Folder/synpic29219.jpg,Are there normal number of kidneys?,Yes,CLOSED
+294,./VQA_RAD Image Folder/synpic29219.jpg,Does this look like a healthy liver?,Yes,CLOSED
+295,./VQA_RAD Image Folder/synpic29219.jpg,Is the liver normal?,Yes,CLOSED
+298,./VQA_RAD Image Folder/synpic32933.jpg,Is this a normal x ray?,No,CLOSED
+299,./VQA_RAD Image Folder/synpic32933.jpg,Is the right hemidiaphragm normal?,No,CLOSED
+300,./VQA_RAD Image Folder/synpic28695.jpg,Is the mass homogeneous?,No,CLOSED
+305,./VQA_RAD Image Folder/synpic59356.jpg,Does the mass affect neighboring structure?,Yes,CLOSED
+306,./VQA_RAD Image Folder/synpic59356.jpg,Is there mass effect?,Yes,CLOSED
+307,./VQA_RAD Image Folder/synpic27013.jpg,Is this image normal?,No,CLOSED
+308,./VQA_RAD Image Folder/synpic54823.jpg,Is the small bowel filled with contrast?,Yes,CLOSED
+309,./VQA_RAD Image Folder/synpic54823.jpg,Is the cecum dilated,Yes,CLOSED
+312,./VQA_RAD Image Folder/synpic20260.jpg,Is this in a coronal plane?,no,CLOSED
+313,./VQA_RAD Image Folder/synpic45115.jpg,Is there fat stranding?,Yes,CLOSED
+314,./VQA_RAD Image Folder/synpic21044.jpg,Is the heart abnormal?,Yes,CLOSED
+315,./VQA_RAD Image Folder/synpic21044.jpg,Does the heart appear enlarged?,Yes,CLOSED
+318,./VQA_RAD Image Folder/synpic40314.jpg,Is the surrounding phlegmon normal?,no,CLOSED
+319,./VQA_RAD Image Folder/synpic40314.jpg,Is the fat surrounding the pancreas normal?,no,CLOSED
+325,./VQA_RAD Image Folder/synpic39532.jpg,Are lung markings present in the entire thoracic cavity?,Yes,CLOSED
+326,./VQA_RAD Image Folder/synpic39532.jpg,Is there a pneumothorax present?,No,CLOSED
+327,./VQA_RAD Image Folder/synpic17664.jpg,Do the lung markings extend to the periphery?,Yes,CLOSED
+328,./VQA_RAD Image Folder/synpic17664.jpg,Is a pneumothorax present in this image?,No,CLOSED
+329,./VQA_RAD Image Folder/synpic47783.jpg,Does the width of the heart exceed more than half of the thorax?,No,CLOSED
+331,./VQA_RAD Image Folder/synpic31955.jpg,Is the diaphragm obscured?,No,CLOSED
+332,./VQA_RAD Image Folder/synpic31955.jpg,Is the diaphragm clearly visualized on both sides?,Yes,CLOSED
+333,./VQA_RAD Image Folder/synpic45557.jpg,Are nodular calcifications present in the lungs?,No,CLOSED
+338,./VQA_RAD Image Folder/synpic34449.jpg,Are the calcifications superior or inferior to the diaphragm?,Superior,CLOSED
+342,./VQA_RAD Image Folder/synpic57520.jpg,Is there more than one organ system present in the image?,no,CLOSED
+345,./VQA_RAD Image Folder/synpic45557.jpg,Do bones appear lighter on this image's modality?,yes,CLOSED
+346,./VQA_RAD Image Folder/synpic24220.jpg,Are the bowel loops on the right or left side of the patient?,Left side,CLOSED
+348,./VQA_RAD Image Folder/synpic41050.jpg,Is there evidence of periappendiceal fluid and fat stranding?,Yes,CLOSED
+350,./VQA_RAD Image Folder/synpic41050.jpg,Is the appendix visualized with contrast?,No,CLOSED
+351,./VQA_RAD Image Folder/synpic41050.jpg,Is there contrast in the appendix?,No,CLOSED
+353,./VQA_RAD Image Folder/synpic27985.jpg,Is there more than one intussusception present?,No,CLOSED
+354,./VQA_RAD Image Folder/synpic27985.jpg,Are any organs besides the intestines present in this image?,Yes,CLOSED
+356,./VQA_RAD Image Folder/synpic35914.jpg,Is a cystic cavity present in the left kidney on this image?,No,CLOSED
+357,./VQA_RAD Image Folder/synpic35914.jpg,Is there a cyst in the left kidney?,No,CLOSED
+358,./VQA_RAD Image Folder/synpic33689.jpg,Is this in the lumbar vertebral level?,yes,CLOSED
+359,./VQA_RAD Image Folder/synpic27985.jpg,Is the pathologic part of this image the small bowel or colon?,Small bowel,CLOSED
+362,./VQA_RAD Image Folder/synpic39532.jpg,Is there more that one lesion present?,No,CLOSED
+363,./VQA_RAD Image Folder/synpic27601.jpg,Is the liver normal?,Yes,CLOSED
+364,./VQA_RAD Image Folder/synpic27601.jpg,Is a ring enhancing lesion present in the right lobe of the liver?,No,CLOSED
+365,./VQA_RAD Image Folder/synpic34836.jpg,Is the lesion on the patient's right or left side?,Left side,CLOSED
+370,./VQA_RAD Image Folder/synpic17664.jpg,Is the diaphragm clearly visualized on both sides of the thorax?,Yes,CLOSED
+371,./VQA_RAD Image Folder/synpic17664.jpg,Is the diaphragm obscured?,No,CLOSED
+372,./VQA_RAD Image Folder/synpic21995.jpg,Is the liver abnormal?,No,CLOSED
+373,./VQA_RAD Image Folder/synpic21995.jpg,Are there any abnormal hypodense lesions in the liver?,No,CLOSED
+374,./VQA_RAD Image Folder/synpic24390.jpg,Is the heart wider than more than half the width of the thorax?,No,CLOSED
+376,./VQA_RAD Image Folder/synpic23803.jpg,Is there evidence of subdiaphragmatic free air on the left?,No,CLOSED
+377,./VQA_RAD Image Folder/synpic23803.jpg,Is the free air under the left hemidiaphragm pathologic?,No,CLOSED
+378,./VQA_RAD Image Folder/synpic21995.jpg,Is the largest cyst in the left or right kidney?,Left kidney,CLOSED
+380,./VQA_RAD Image Folder/synpic33689.jpg,Was oral or IV contrast used?,Both,CLOSED
+381,./VQA_RAD Image Folder/synpic21995.jpg,Are the lesions in the image more or less dense than surrounding tissue?,more dense,CLOSED
+383,./VQA_RAD Image Folder/synpic57520.jpg,Is the primary abnormality more or less dense than surrounding matter?,less dense,CLOSED
+384,./VQA_RAD Image Folder/synpic57520.jpg,"What is denser, the mass or the surrounding brain tissue?",surrounding tissue,CLOSED
+385,./VQA_RAD Image Folder/synpic27601.jpg,Is the lesion in this image more or less dense than the surrounding tissue?,Less dense,CLOSED
+386,./VQA_RAD Image Folder/synpic27601.jpg,"What is denser, the lesion or the surrounding tissue?",The surrounding tissue,CLOSED
+387,./VQA_RAD Image Folder/synpic57520.jpg,Was contrast applied?,no,CLOSED
+388,./VQA_RAD Image Folder/synpic34449.jpg,Is this an AP image?,no,CLOSED
+389,./VQA_RAD Image Folder/synpic19782.jpg,Are calcified lesions present in the lung fields?,No,CLOSED
+390,./VQA_RAD Image Folder/synpic19782.jpg,Is there evidence of large calcified lesions in the lung fields?,No,CLOSED
+391,./VQA_RAD Image Folder/synpic24220.jpg,Is the gallbladder present?,Yes,CLOSED
+394,./VQA_RAD Image Folder/synpic19782.jpg,Is there free air in the supraclavicular fossae?,Yes,CLOSED
+396,./VQA_RAD Image Folder/synpic23053.jpg,Is the air under the left hemidiaphragm pathologic?,No,CLOSED
+397,./VQA_RAD Image Folder/synpic23053.jpg,Is there free air under the left diaphragm?,No,CLOSED
+398,./VQA_RAD Image Folder/synpic24390.jpg,Is this image of the thorax?,yes,CLOSED
+412,./VQA_RAD Image Folder/synpic24390.jpg,Is this image a CT scan?,no,CLOSED
+413,./VQA_RAD Image Folder/synpic57520.jpg,Is there evidence of hematoma?,No,CLOSED
+414,./VQA_RAD Image Folder/synpic57520.jpg,Is there blood present?,No,CLOSED
+415,./VQA_RAD Image Folder/synpic45557.jpg,Are the borders of the heart clearly visualized?,yes,CLOSED
+419,./VQA_RAD Image Folder/synpic33689.jpg,Is the duodenum edematous?,Yes,CLOSED
+420,./VQA_RAD Image Folder/synpic24390.jpg,Is the largest air collection on the patient's left or the right side?,Right side,CLOSED
+424,./VQA_RAD Image Folder/synpic13385.jpg,Is the air under the left hemidiaphragm pathologic?,No,CLOSED
+425,./VQA_RAD Image Folder/synpic13385.jpg,Is subdiaphragmatic air present on the left side?,No,CLOSED
+430,./VQA_RAD Image Folder/synpic35914.jpg,Is there an intussusception present?,No,CLOSED
+431,./VQA_RAD Image Folder/synpic35914.jpg,Is there evidence of intussusception on the right side?,No,CLOSED
+432,./VQA_RAD Image Folder/synpic47783.jpg,Is there a mass in the right hilum?,No,CLOSED
+433,./VQA_RAD Image Folder/synpic47783.jpg,Is there evidence of a mass lesion at the right hilum?,No,CLOSED
+434,./VQA_RAD Image Folder/synpic31962.jpg,Is there a fracture on the left 5th rib?,No,CLOSED
+435,./VQA_RAD Image Folder/synpic31962.jpg,Is the left fifth rib broken?,No,CLOSED
+436,./VQA_RAD Image Folder/synpic24390.jpg,Is subcutaneous air present?,No,CLOSED
+437,./VQA_RAD Image Folder/synpic24390.jpg,Is there evidence of subcutaneous air collection?,No,CLOSED
+438,./VQA_RAD Image Folder/synpic45557.jpg,Are any ribs in the image fractured?,No,CLOSED
+439,./VQA_RAD Image Folder/synpic45557.jpg,Are there any fractures present?,No,CLOSED
+441,./VQA_RAD Image Folder/synpic34449.jpg,Is there subcutaneous air present in the right neck?,Yes,CLOSED
+442,./VQA_RAD Image Folder/synpic21604.jpg,Is this image taken above the diaphragm?,no,CLOSED
+443,./VQA_RAD Image Folder/synpic23053.jpg,Is the opacity near the left lung apex pathologic?,No,CLOSED
+446,./VQA_RAD Image Folder/synpic13385.jpg,Is a pneumothorax present in the left apex?,No,CLOSED
+451,./VQA_RAD Image Folder/synpic24220.jpg,Are the kidneys present in this image?,No,CLOSED
+454,./VQA_RAD Image Folder/synpic35914.jpg,Is the colon more prominent on the patient's right or left side?,Left,CLOSED
+456,./VQA_RAD Image Folder/synpic45557.jpg,Is the heart size in this image smaller or larger than if the image was taken AP?,Smaller,CLOSED
+457,./VQA_RAD Image Folder/synpic31962.jpg,Is there any inappropriate air collection in subcutaneous tissue?,No,CLOSED
+458,./VQA_RAD Image Folder/synpic31962.jpg,Is subcutaneous air present?,No,CLOSED
+460,./VQA_RAD Image Folder/synpic45557.jpg,Is the costophrenic angle blunted?,Yes,CLOSED
+462,./VQA_RAD Image Folder/synpic49381.jpg,Is there any hemorrhage?,No,CLOSED
+465,./VQA_RAD Image Folder/synpic39240.jpg,Is the cerebellum visible?,no,CLOSED
+466,./VQA_RAD Image Folder/synpic50949.jpg,Is this an axial image?,yes,CLOSED
+467,./VQA_RAD Image Folder/synpic21902.jpg,Is the liver normal in size?,No,CLOSED
+468,./VQA_RAD Image Folder/synpic24319.jpg,Is the liver visible in the image?,No,CLOSED
+469,./VQA_RAD Image Folder/synpic53978.jpg,Is this an axial image?,yes,CLOSED
+470,./VQA_RAD Image Folder/synpic31916.jpg,Is this film properly exposed?,yes,CLOSED
+471,./VQA_RAD Image Folder/synpic60096.jpg,Is it possible to see the cerebellum in this image?,no,CLOSED
+473,./VQA_RAD Image Folder/synpic24538.jpg,Is the heart dilated?,No,CLOSED
+476,./VQA_RAD Image Folder/synpic42182.jpg,Is the patient's kidney this large mass to the right?,Yes,CLOSED
+477,./VQA_RAD Image Folder/synpic54795.jpg,Are the temporal bones fractured?,No,CLOSED
+478,./VQA_RAD Image Folder/synpic19118.jpg,Are these small opacities in the right lung calcifications?,No,CLOSED
+479,./VQA_RAD Image Folder/synpic52951.jpg,Is there any shifting on the path of the trachea?,No,CLOSED
+480,./VQA_RAD Image Folder/synpic60096.jpg,Is there swelling of the choroid fissure?,No,CLOSED
+481,./VQA_RAD Image Folder/synpic24538.jpg,Is there consolidation in the lungs?,No,CLOSED
+482,./VQA_RAD Image Folder/synpic39240.jpg,Is this a MRI image?,yes,CLOSED
+483,./VQA_RAD Image Folder/synpic47737.jpg,Is there swelling around the lesion?,No,CLOSED
+485,./VQA_RAD Image Folder/synpic34017.jpg,Are the basal ganglia enlarged?,No,CLOSED
+486,./VQA_RAD Image Folder/synpic47356.jpg,Is there any other alteration in the image?,No,CLOSED
+488,./VQA_RAD Image Folder/synpic53978.jpg,Is the medulla swollen?,Yes,CLOSED
+492,./VQA_RAD Image Folder/synpic41788.jpg,Is the lesion infiltrating?,No,CLOSED
+493,./VQA_RAD Image Folder/synpic41772.jpg,Is the abdomen distended?,No,CLOSED
+494,./VQA_RAD Image Folder/synpic33844.jpg,Is there leakage of contrast?,No,CLOSED
+496,./VQA_RAD Image Folder/synpic52951.jpg,Is this a solitary nodule?,Yes,CLOSED
+497,./VQA_RAD Image Folder/synpic33844.jpg,Is there ascites?,No,CLOSED
+499,./VQA_RAD Image Folder/synpic34017.jpg,Is there any hemorrhage?,No,CLOSED
+500,./VQA_RAD Image Folder/synpic31916.jpg,Is the right lung normal in size?,No,CLOSED
+501,./VQA_RAD Image Folder/synpic41772.jpg,Is there a cyst in the right kidney?,No,CLOSED
+503,./VQA_RAD Image Folder/synpic34017.jpg,Is there involvement of the temporal lobes?,No,CLOSED
+504,./VQA_RAD Image Folder/synpic41788.jpg,Are the brain ventricles visible?,No,CLOSED
+505,./VQA_RAD Image Folder/synpic47737.jpg,Are the brain gyri atrophied?,No,CLOSED
+506,./VQA_RAD Image Folder/synpic21410.jpg,Is there fluid in the anterior abdominal wall?,No,CLOSED
+507,./VQA_RAD Image Folder/synpic58261.jpg,Are the lateral ventricles compressed?,Yes,CLOSED
+508,./VQA_RAD Image Folder/synpic39240.jpg,Is the anatomy of the brain gyri affected?,No,CLOSED
+509,./VQA_RAD Image Folder/synpic19118.jpg,Is this a cyst in the left lung?,No,CLOSED
+511,./VQA_RAD Image Folder/synpic31916.jpg,Is the stomach dilated?,no,CLOSED
+514,./VQA_RAD Image Folder/synpic50949.jpg,Is the right kidney at its normal height in the abdomen?,Yes,CLOSED
+515,./VQA_RAD Image Folder/synpic52951.jpg,Is this an AP image?,no,CLOSED
+516,./VQA_RAD Image Folder/synpic60096.jpg,Is this an infiltrating mass?,Yes,CLOSED
+518,./VQA_RAD Image Folder/synpic41772.jpg,Is it contrast these hyperintensities in the intestines?,Yes,CLOSED
+521,./VQA_RAD Image Folder/synpic53978.jpg,Is there lesion to other structures besides the medulla?,No,CLOSED
+523,./VQA_RAD Image Folder/synpic54795.jpg,Are there any other cysts in the image?,No,CLOSED
+524,./VQA_RAD Image Folder/synpic50949.jpg,Is there any lesion in the left kidney,No,CLOSED
+525,./VQA_RAD Image Folder/synpic42182.jpg,Are there multiple masses or just a single big one?,Just one,CLOSED
+526,./VQA_RAD Image Folder/synpic50949.jpg,Are the kidneys atrophied?,No,CLOSED
+529,./VQA_RAD Image Folder/synpic60096.jpg,Is this a CT image?,no,CLOSED
+532,./VQA_RAD Image Folder/synpic47356.jpg,Is there leakage of blood?,No,CLOSED
+533,./VQA_RAD Image Folder/synpic47737.jpg,Is it possible to see the cerebellum?,No,CLOSED
+534,./VQA_RAD Image Folder/synpic53978.jpg,Is this a CT image?,No,CLOSED
+537,./VQA_RAD Image Folder/synpic42182.jpg,Is the left kidney affected?,No,CLOSED
+538,./VQA_RAD Image Folder/synpic49381.jpg,Is the brain atrophied or shrunk?,No,CLOSED
+539,./VQA_RAD Image Folder/synpic41788.jpg,Is there herniation?,No,CLOSED
+540,./VQA_RAD Image Folder/synpic39240.jpg,Are there fractures on the skull?,No,CLOSED
+541,./VQA_RAD Image Folder/synpic53978.jpg,Is there any lesion to bone structures?,No,CLOSED
+542,./VQA_RAD Image Folder/synpic33226.jpg,Is the heart a normal size?,Yes,CLOSED
+543,./VQA_RAD Image Folder/synpic33226.jpg,Is the heart size normal?,Yes,CLOSED
+544,./VQA_RAD Image Folder/synpic50943.jpg,Can a pulmonary mass be appreciated?,no,CLOSED
+545,./VQA_RAD Image Folder/synpic50943.jpg,Is a pulmonary mass present?,no,CLOSED
+548,./VQA_RAD Image Folder/synpic44865.jpg,Is this a solid or cystic lesion?,Solid,CLOSED
+549,./VQA_RAD Image Folder/synpic44865.jpg,Is the lesion a solid or cystic lesion?,Solid,CLOSED
+550,./VQA_RAD Image Folder/synpic16810.jpg,Is this in the PA plane?,yes,CLOSED
+551,./VQA_RAD Image Folder/synpic50943.jpg,Is there anything abnormal about the heart size?,Yes,CLOSED
+552,./VQA_RAD Image Folder/synpic50943.jpg,Is the heart enlarged?,Yes,CLOSED
+553,./VQA_RAD Image Folder/synpic43648.jpg,Can you see the esophagus in this image?,No,CLOSED
+554,./VQA_RAD Image Folder/synpic43648.jpg,Is the esophagus visible?,No,CLOSED
+555,./VQA_RAD Image Folder/synpic40096.jpg,Is this supratentorial or infratentorial?,supratentorial,CLOSED
+556,./VQA_RAD Image Folder/synpic28378.jpg,Is this patient male or female?,Female,CLOSED
+558,./VQA_RAD Image Folder/synpic40096.jpg,Is the cerebellum present in the image?,no,CLOSED
+559,./VQA_RAD Image Folder/synpic33226.jpg,Can this image highlight bone fractures (if present)?,yes,CLOSED
+560,./VQA_RAD Image Folder/synpic60423.jpg,Can you appreciate a pleural effusion?,no,CLOSED
+561,./VQA_RAD Image Folder/synpic60423.jpg,Is a pleural effusion present?,no,CLOSED
+562,./VQA_RAD Image Folder/synpic46943.jpg,Do you see a subdural hematoma?,No,CLOSED
+563,./VQA_RAD Image Folder/synpic46943.jpg,Is there a subdural hematoma?,No,CLOSED
+565,./VQA_RAD Image Folder/synpic60423.jpg,Is the heart enlarged?,No,CLOSED
+566,./VQA_RAD Image Folder/synpic60423.jpg,Is the heart size increased?,No,CLOSED
+567,./VQA_RAD Image Folder/synpic48749.jpg,Is this a ring enhancing lesion?,no,CLOSED
+568,./VQA_RAD Image Folder/synpic48749.jpg,Is there ring-enhancement?,no,CLOSED
+569,./VQA_RAD Image Folder/synpic48749.jpg,Are the dark areas grey or white matter?,White matter,CLOSED
+572,./VQA_RAD Image Folder/synpic40096.jpg,Is there a fracture?,No,CLOSED
+573,./VQA_RAD Image Folder/synpic40096.jpg,Is a fracture present?,No,CLOSED
+574,./VQA_RAD Image Folder/synpic16810.jpg,Is this modality safe for pregnant women?,No,CLOSED
+575,./VQA_RAD Image Folder/synpic27402.jpg,Is this image sufficient for a diagnosis?,No,CLOSED
+576,./VQA_RAD Image Folder/synpic27402.jpg,Is the image enough to diagnose?,No,CLOSED
+578,./VQA_RAD Image Folder/synpic42307.jpg,Is this an abscess or cancer?,Abscess,CLOSED
+581,./VQA_RAD Image Folder/synpic50943.jpg,Is there a right-sided pleural effusion?,no,CLOSED
+582,./VQA_RAD Image Folder/synpic50943.jpg,Is there an effusion present on the right-side?,no,CLOSED
+583,./VQA_RAD Image Folder/synpic16810.jpg,Do you see a pleural effusion?,No,CLOSED
+584,./VQA_RAD Image Folder/synpic16810.jpg,Is a pleural effusion present?,No,CLOSED
+585,./VQA_RAD Image Folder/synpic25758.jpg,Are sections of bowel recognizable?,yes,CLOSED
+586,./VQA_RAD Image Folder/synpic33226.jpg,Is a pleural effusion present?,No,CLOSED
+587,./VQA_RAD Image Folder/synpic33226.jpg,Is there a pleural effusion?,No,CLOSED
+588,./VQA_RAD Image Folder/synpic31248.jpg,Is the heart size abnormal?,No,CLOSED
+589,./VQA_RAD Image Folder/synpic31248.jpg,Is the heart enlarged?,No,CLOSED
+590,./VQA_RAD Image Folder/synpic40096.jpg,Can fluids be highlighted with this modality?,yes,CLOSED
+593,./VQA_RAD Image Folder/synpic25758.jpg,Is the patient lying down?,yes,CLOSED
+595,./VQA_RAD Image Folder/synpic16810.jpg,Can you evaluate the kidneys 	bladde r	or ureters in this image?,No,CLOSED
+596,./VQA_RAD Image Folder/synpic30215.jpg,Are the kidneys normal?,yes,CLOSED
+597,./VQA_RAD Image Folder/synpic30215.jpg,Do the kidneys appear to be normal?,yes,CLOSED
+598,./VQA_RAD Image Folder/synpic57935.jpg,Are the lateral ventricles visible?,yes,CLOSED
+599,./VQA_RAD Image Folder/synpic57935.jpg,Can the lateral ventricles be seen?,yes,CLOSED
+600,./VQA_RAD Image Folder/synpic46943.jpg,Can you appreciate a shift of the midline?,Yes,CLOSED
+601,./VQA_RAD Image Folder/synpic46943.jpg,Is there a midline shift?,Yes,CLOSED
+604,./VQA_RAD Image Folder/synpic60423.jpg,Can you diagnose a pericardial effusion from this image?,No,CLOSED
+605,./VQA_RAD Image Folder/synpic60423.jpg,Is this image sufficient to diagnose pericardial effusion?,No,CLOSED
+606,./VQA_RAD Image Folder/synpic46943.jpg,Can a diagnosis or impression be made in this plane?,yes,CLOSED
+607,./VQA_RAD Image Folder/synpic38630.jpg,Does this mass likely represent a neoplastic process?,No,CLOSED
+608,./VQA_RAD Image Folder/synpic38630.jpg,IS this a neoplastic process?,No,CLOSED
+609,./VQA_RAD Image Folder/synpic25758.jpg,Would perform this same modality in a patient with AKI?,no,CLOSED
+610,./VQA_RAD Image Folder/synpic25758.jpg,Are abdominal fat pads prominently visualized?,No,CLOSED
+611,./VQA_RAD Image Folder/synpic25758.jpg,Can you see the abdominal fat pads?,No,CLOSED
+612,./VQA_RAD Image Folder/synpic28378.jpg,Is there a pleural effusion present?,No,CLOSED
+613,./VQA_RAD Image Folder/synpic28378.jpg,Is there a pleural effusion,No,CLOSED
+614,./VQA_RAD Image Folder/synpic27402.jpg,Did this patient sustain physical damage?,no,CLOSED
+615,./VQA_RAD Image Folder/synpic27402.jpg,Do you suspect a physical injury?,no,CLOSED
+616,./VQA_RAD Image Folder/synpic44865.jpg,Can you see all of the ribs on the left side?,no,CLOSED
+617,./VQA_RAD Image Folder/synpic44865.jpg,Can the left ribs be evaluated?,no,CLOSED
+618,./VQA_RAD Image Folder/synpic31248.jpg,Can you appreciate a pleural effusion anywhere?,no,CLOSED
+619,./VQA_RAD Image Folder/synpic31248.jpg,Is pleural effusion present?,no,CLOSED
+620,./VQA_RAD Image Folder/synpic30215.jpg,Are adrenal glands present in this image?,no,CLOSED
+621,./VQA_RAD Image Folder/synpic30215.jpg,Can you see the adrenals?,no,CLOSED
+622,./VQA_RAD Image Folder/synpic57935.jpg,Did the problem originate in the brain?,no,CLOSED
+623,./VQA_RAD Image Folder/synpic57935.jpg,Do you suspect a primary brain process?,no,CLOSED
+624,./VQA_RAD Image Folder/synpic32136.jpg,Is the vertebrae fractured?,no,CLOSED
+625,./VQA_RAD Image Folder/synpic32136.jpg,Is there a verterbral fracture?,no,CLOSED
+626,./VQA_RAD Image Folder/synpic25758.jpg,Can you evaluate a mediastinum in the shown image?,No,CLOSED
+627,./VQA_RAD Image Folder/synpic25758.jpg,Is the mediastinum visualized?,No,CLOSED
+628,./VQA_RAD Image Folder/synpic33226.jpg,Does the left humerus appear to be fractured?,No,CLOSED
+629,./VQA_RAD Image Folder/synpic33226.jpg,Is there a fracture of the left humerus?,No,CLOSED
+630,./VQA_RAD Image Folder/synpic43648.jpg,Can this plane detect an aortic aneurysm 	if present?,yes,CLOSED
+631,./VQA_RAD Image Folder/synpic47196.jpg,Can a diagnosis of appendicitis be made from this image?,No,CLOSED
+632,./VQA_RAD Image Folder/synpic47196.jpg,Is this confirmed appendicitis?,No,CLOSED
+633,./VQA_RAD Image Folder/synpic33226.jpg,Are both lungs abnormally inflated?,no,CLOSED
+634,./VQA_RAD Image Folder/synpic40096.jpg,Can you visualize the 4th ventricle?,No,CLOSED
+635,./VQA_RAD Image Folder/synpic40096.jpg,Is the 4th ventricle present in this image?,No,CLOSED
+636,./VQA_RAD Image Folder/synpic44865.jpg,Can a pleural effusion be appreciated on the right side?,no,CLOSED
+637,./VQA_RAD Image Folder/synpic44865.jpg,Is there a right-sided pleural effusion?,no,CLOSED
+638,./VQA_RAD Image Folder/synpic38263.jpg,Do you suspect a physical injury or a medical process?,Medical process,CLOSED
+639,./VQA_RAD Image Folder/synpic38263.jpg,What is the cause of this finding: medical process or physical injury?,Medical process,CLOSED
+640,./VQA_RAD Image Folder/synpic46943.jpg,Does the skull appear fractured?,No,CLOSED
+641,./VQA_RAD Image Folder/synpic46943.jpg,Is there a skull fracture?,No,CLOSED
+644,./VQA_RAD Image Folder/synpic41325.jpg,Is this an anoxic injury?,yes,CLOSED
+645,./VQA_RAD Image Folder/synpic41325.jpg,Is there anoxic brain infarction?,yes,CLOSED
+648,./VQA_RAD Image Folder/synpic32962.jpg,Do you see hylar lymphadenopathy in this image?,yes,CLOSED
+649,./VQA_RAD Image Folder/synpic32962.jpg,is there hylar lymphadenopathy?,yes,CLOSED
+650,./VQA_RAD Image Folder/synpic32962.jpg,Is there a widened mediastinum?,Yes,CLOSED
+651,./VQA_RAD Image Folder/synpic32962.jpg,Is the mediastinum wider than normal?,Yes,CLOSED
+652,./VQA_RAD Image Folder/synpic18651.jpg,Does this image show heart failure?,yes,CLOSED
+653,./VQA_RAD Image Folder/synpic18651.jpg,is this heart failure,yes,CLOSED
+654,./VQA_RAD Image Folder/synpic18651.jpg,is the heart enlarged?,yes,CLOSED
+655,./VQA_RAD Image Folder/synpic18651.jpg,Is there cardiomegaly?,yes,CLOSED
+656,./VQA_RAD Image Folder/synpic46976.jpg,is the heart enlarged?,yes,CLOSED
+657,./VQA_RAD Image Folder/synpic46976.jpg,Is there cardiomegaly?,yes,CLOSED
+658,./VQA_RAD Image Folder/synpic32962.jpg,Is this coronal plane?,yes,CLOSED
+659,./VQA_RAD Image Folder/synpic51926.jpg,is the stomach wall thickened?,yes,CLOSED
+660,./VQA_RAD Image Folder/synpic51926.jpg,Is there thickening of the gastric wall?,yes,CLOSED
+663,./VQA_RAD Image Folder/synpic51383.jpg,is this an axial plane image,yes,CLOSED
+664,./VQA_RAD Image Folder/synpic46539.jpg,Is there fluid in the lung?,yes,CLOSED
+665,./VQA_RAD Image Folder/synpic46539.jpg,Is this a pleural effusion,yes,CLOSED
+666,./VQA_RAD Image Folder/synpic39301.jpg,Is mass effect present?,no,CLOSED
+667,./VQA_RAD Image Folder/synpic39301.jpg,Is there mass effect?,no,CLOSED
+668,./VQA_RAD Image Folder/synpic51872.jpg,Is there a lung mass?,yes,CLOSED
+669,./VQA_RAD Image Folder/synpic51872.jpg,Is there a mass in the lung?,yes,CLOSED
+670,./VQA_RAD Image Folder/synpic43433.jpg,is there a bowel obstrution,yes,CLOSED
+671,./VQA_RAD Image Folder/synpic43433.jpg,Is the bowel obstructed?,yes,CLOSED
+672,./VQA_RAD Image Folder/synpic39301.jpg,Is there hemorrhage?,no,CLOSED
+673,./VQA_RAD Image Folder/synpic39301.jpg,Is hemorrhage seen?,no,CLOSED
+676,./VQA_RAD Image Folder/synpic24424.jpg,is the peritoneum thickened?,yes,CLOSED
+677,./VQA_RAD Image Folder/synpic24424.jpg,Is there thickening of the peritoneum?,yes,CLOSED
+679,./VQA_RAD Image Folder/synpic40596.jpg,Is this mass located in the liver?,yes,CLOSED
+680,./VQA_RAD Image Folder/synpic40596.jpg,Is this a hepatic mass?,yes,CLOSED
+685,./VQA_RAD Image Folder/synpic31259.jpg,is there a mass,yes,CLOSED
+686,./VQA_RAD Image Folder/synpic31259.jpg,Is a mass present in this xray?,yes,CLOSED
+689,./VQA_RAD Image Folder/synpic23989.jpg,does this constitute a pulmonary pathology?,yes,CLOSED
+691,./VQA_RAD Image Folder/synpic56388.jpg,Are the sulci blunted?,yes,CLOSED
+692,./VQA_RAD Image Folder/synpic56388.jpg,Is there blunting of the sulci?,yes,CLOSED
+693,./VQA_RAD Image Folder/synpic27597.jpg,is the mass cystic?,yes,CLOSED
+694,./VQA_RAD Image Folder/synpic27597.jpg,Would you describe the mass as cystic?,yes,CLOSED
+697,./VQA_RAD Image Folder/synpic46539.jpg,Is this lesion loculated,no,CLOSED
+698,./VQA_RAD Image Folder/synpic46539.jpg,Is there loculation of this lesion?,no,CLOSED
+699,./VQA_RAD Image Folder/synpic22037.jpg,Is this a standing CXR,no,CLOSED
+703,./VQA_RAD Image Folder/synpic23989.jpg,is this an AP CXR,yes,CLOSED
+704,./VQA_RAD Image Folder/synpic39301.jpg,Is this an axial image?,yes,CLOSED
+707,./VQA_RAD Image Folder/synpic56388.jpg,is there brain edema,yes,CLOSED
+708,./VQA_RAD Image Folder/synpic56388.jpg,Is the brain swollen?,yes,CLOSED
+709,./VQA_RAD Image Folder/synpic22037.jpg,is the pulmonary system shown?,yes,CLOSED
+712,./VQA_RAD Image Folder/synpic40596.jpg,Is the structure cystic?,yes,CLOSED
+713,./VQA_RAD Image Folder/synpic40596.jpg,Is the mass a cyst?,yes,CLOSED
+714,./VQA_RAD Image Folder/synpic27597.jpg,Do the masses contain calcification?,yes,CLOSED
+715,./VQA_RAD Image Folder/synpic27597.jpg,is there calcification,yes,CLOSED
+716,./VQA_RAD Image Folder/synpic55464.jpg,Is the mediastinum widened?,yes,CLOSED
+717,./VQA_RAD Image Folder/synpic55464.jpg,Is there a widened mediastium?,yes,CLOSED
+719,./VQA_RAD Image Folder/synpic21700.jpg,is the stomach filled?,yes,CLOSED
+720,./VQA_RAD Image Folder/synpic21700.jpg,Is there gastric fullness?,yes,CLOSED
+725,./VQA_RAD Image Folder/synpic40596.jpg,is the renal system dilated?,yes,CLOSED
+726,./VQA_RAD Image Folder/synpic40596.jpg,Is there hydronephrosis?,yes,CLOSED
+727,./VQA_RAD Image Folder/synpic46976.jpg,are there increased vascular markings,yes,CLOSED
+728,./VQA_RAD Image Folder/synpic46976.jpg,Are the vascular markings increased?,yes,CLOSED
+729,./VQA_RAD Image Folder/synpic43433.jpg,Is the bowel dilated?,yes,CLOSED
+730,./VQA_RAD Image Folder/synpic43433.jpg,is there dilation of the bowel?,yes,CLOSED
+733,./VQA_RAD Image Folder/synpic27597.jpg,Can you appreciate a mass in this image?,yes,CLOSED
+734,./VQA_RAD Image Folder/synpic27597.jpg,is there a mass demonstrated?,yes,CLOSED
+736,./VQA_RAD Image Folder/synpic32962.jpg,Doe this image depict an interstitial lung process?,yes,CLOSED
+737,./VQA_RAD Image Folder/synpic32962.jpg,Is there an interstitial lung process?,yes,CLOSED
+738,./VQA_RAD Image Folder/synpic41325.jpg,is the caudate nucleus involved?,yes,CLOSED
+739,./VQA_RAD Image Folder/synpic41325.jpg,Is there involvement of the caudate nucleus?,yes,CLOSED
+742,./VQA_RAD Image Folder/synpic55464.jpg,Is this a PA film?,yes,CLOSED
+743,./VQA_RAD Image Folder/synpic55464.jpg,Does the pathology involve the CV system,yes,CLOSED
+744,./VQA_RAD Image Folder/synpic32108.jpg,Does this image show a normal gallbladder?,yes,CLOSED
+745,./VQA_RAD Image Folder/synpic32108.jpg,Is the GB normal?,yes,CLOSED
+748,./VQA_RAD Image Folder/synpic32108.jpg,Is there gall bladder pathology?,no,CLOSED
+749,./VQA_RAD Image Folder/synpic32108.jpg,Is there pathology of the gallbladder?,no,CLOSED
+752,./VQA_RAD Image Folder/synpic21700.jpg,Can you appreciate inflammation?,yes,CLOSED
+753,./VQA_RAD Image Folder/synpic21700.jpg,is there inflammation?,yes,CLOSED
+754,./VQA_RAD Image Folder/synpic22037.jpg,Is the chest xray underexposed?,yes,CLOSED
+755,./VQA_RAD Image Folder/synpic22037.jpg,Is this image underexposed?,yes,CLOSED
+756,./VQA_RAD Image Folder/synpic56388.jpg,Can you appreciate hemorrhage in this image?,yes,CLOSED
+757,./VQA_RAD Image Folder/synpic56388.jpg,Is there hemorrhage,yes,CLOSED
+764,./VQA_RAD Image Folder/synpic51872.jpg,Do you see a cavitary lesion in this chest xray?,yes,CLOSED
+765,./VQA_RAD Image Folder/synpic51872.jpg,is there a cavitary lesion?,yes,CLOSED
+767,./VQA_RAD Image Folder/synpic27047.jpg,Does this patient have cardiomegaly?,No,CLOSED
+769,./VQA_RAD Image Folder/synpic21042.jpg,Is this patient intubated?,No,CLOSED
+770,./VQA_RAD Image Folder/synpic20208.jpg,Is there intraperitoneal hemorrhage present in this image?,Yes,CLOSED
+771,./VQA_RAD Image Folder/synpic31467.jpg,Can the kidneys be visualized in this CT scan?,Yes,CLOSED
+775,./VQA_RAD Image Folder/synpic21042.jpg,Is this a PA image?,yes,CLOSED
+776,./VQA_RAD Image Folder/synpic33378.jpg,Does this patient have a pneumothorax?,Yes,CLOSED
+779,./VQA_RAD Image Folder/synpic100132.jpg,Does this radiograph contain parts of the cardiovascular system?,yes,CLOSED
+780,./VQA_RAD Image Folder/synpic55317.jpg,Does this patient have a skull fracture?,No,CLOSED
+781,./VQA_RAD Image Folder/synpic53635.jpg,Does this image show a normal gallbladder?,No,CLOSED
+782,./VQA_RAD Image Folder/synpic22982.jpg,Is there fat stranding around the appendix?,Yes,CLOSED
+783,./VQA_RAD Image Folder/synpic100132.jpg,Is the heart enlarged?,No,CLOSED
+785,./VQA_RAD Image Folder/synpic16520.jpg,Is there acute blood present on this head CT?,No,CLOSED
+787,./VQA_RAD Image Folder/synpic33378.jpg,Does this patient have a pleural effusion?,No,CLOSED
+788,./VQA_RAD Image Folder/synpic100132.jpg,Was this image taken in the AP or PA plane?,PA,CLOSED
+790,./VQA_RAD Image Folder/synpic20208.jpg,Is this an MRI?,no,CLOSED
+791,./VQA_RAD Image Folder/synpic28355.jpg,Does this patient have a pneumothorax?,No,CLOSED
+792,./VQA_RAD Image Folder/synpic28355.jpg,Does this xray show an intubated patient?,No,CLOSED
+793,./VQA_RAD Image Folder/synpic53635.jpg,Is this an axial image?,yes,CLOSED
+795,./VQA_RAD Image Folder/synpic55317.jpg,Does this image display the CNS?,yes,CLOSED
+796,./VQA_RAD Image Folder/synpic31467.jpg,Is this CT scan enhanced by IV contrast?,Yes,CLOSED
+797,./VQA_RAD Image Folder/synpic21042.jpg,Does this image show a pneumothorax?,No,CLOSED
+799,./VQA_RAD Image Folder/synpic55317.jpg,Does this image display hydrocephalus?,Yes,CLOSED
+804,./VQA_RAD Image Folder/synpic100132.jpg,Is this a CT scan?,no,CLOSED
+807,./VQA_RAD Image Folder/synpic28355.jpg,Is this xray suggestive of aortic dissection?,No,CLOSED
+808,./VQA_RAD Image Folder/synpic16170.jpg,Does this patient have any fractured ribs?,No,CLOSED
+809,./VQA_RAD Image Folder/synpic53635.jpg,Is there fat stranding shown in this image?,Yes,CLOSED
+813,./VQA_RAD Image Folder/synpic22310.jpg,Is this a contrast enhanced image?,Yes,CLOSED
+814,./VQA_RAD Image Folder/synpic55317.jpg,Is this an MRI?,yes,CLOSED
+815,./VQA_RAD Image Folder/synpic31467.jpg,Is the width of the abdominal aorta within normal limits?,No,CLOSED
+818,./VQA_RAD Image Folder/synpic21028.jpg,Is this image enhanced by contrast?,Yes,CLOSED
+819,./VQA_RAD Image Folder/synpic51282.jpg,Is this an MRI or a CT scan?,MRI,CLOSED
+822,./VQA_RAD Image Folder/synpic22982.jpg,Does the appendix appear normal?,No,CLOSED
+823,./VQA_RAD Image Folder/synpic35155.jpg,Was this a contrast CT or a non-contrast CT?,Contrast CT with GI and IV contrast,CLOSED
+824,./VQA_RAD Image Folder/synpic55286.jpg,Do we see diffuse cerebral edema in this MRI?,No,CLOSED
+826,./VQA_RAD Image Folder/synpic27047.jpg,Is there a clavicle fracture shown in this radiograph?,No,CLOSED
+829,./VQA_RAD Image Folder/synpic16520.jpg,Is this a contrast CT or a non-contrast CT?,Non-contrast CT,CLOSED
+830,./VQA_RAD Image Folder/synpic21037.jpg,Does this patient have an endotracheal tube placed?,No,CLOSED
+832,./VQA_RAD Image Folder/synpic21037.jpg,Does this CXR display pneumoperitoneum?,No,CLOSED
+833,./VQA_RAD Image Folder/synpic35155.jpg,Is the appendix seen in this image ruptured?,No,CLOSED
+834,./VQA_RAD Image Folder/synpic22684.jpg,Can the liver be seen in this image?,Yes,CLOSED
+836,./VQA_RAD Image Folder/synpic48122.jpg,Can you see intraperitoneal bleeding in this CT?,No,CLOSED
+839,./VQA_RAD Image Folder/synpic35155.jpg,Is the appendix seen in this image inflamed?,Yes,CLOSED
+840,./VQA_RAD Image Folder/synpic38858.jpg,Can the optic nerve be visualized in this MRI image?,Yes,CLOSED
+841,./VQA_RAD Image Folder/synpic20208.jpg,Does this image display the contents of the abdomen?,yes,CLOSED
+843,./VQA_RAD Image Folder/synpic22982.jpg,Was contrast used with this image?,Yes,CLOSED
+844,./VQA_RAD Image Folder/synpic21042.jpg,Does this image show a pleural effusion?,No,CLOSED
+847,./VQA_RAD Image Folder/synpic16170.jpg,Does this patient have pneumomediastinum?,No,CLOSED
+849,./VQA_RAD Image Folder/synpic35155.jpg,Is this a coronal view?,no,CLOSED
+852,./VQA_RAD Image Folder/synpic19853.jpg,Are these normal kidney findings?,no,CLOSED
+861,./VQA_RAD Image Folder/synpic22156.jpg,Is the Saggital plane?,no,CLOSED
+863,./VQA_RAD Image Folder/synpic17848.jpg,Is there evidence of pneumothorax?,No,CLOSED
+864,./VQA_RAD Image Folder/synpic17848.jpg,Is there a pneumothorax?,No,CLOSED
+867,./VQA_RAD Image Folder/synpic16407.jpg,Are the pulmonary arteries enlarged?,Yes,CLOSED
+868,./VQA_RAD Image Folder/synpic16407.jpg,Do the pulmonary arteries appear enlarged?,Yes,CLOSED
+869,./VQA_RAD Image Folder/synpic35191.jpg,Is this an mri?,yes,CLOSED
+872,./VQA_RAD Image Folder/synpic53033.jpg,Does the lesion appear to be wedge-shaped?,Yes,CLOSED
+873,./VQA_RAD Image Folder/synpic53033.jpg,Is the lesion wedge-shaped?,Yes,CLOSED
+874,./VQA_RAD Image Folder/synpic53033.jpg,Is the lesion on the left or right side of the brain?,Left,CLOSED
+876,./VQA_RAD Image Folder/synpic35191.jpg,Are the lesions in the cerebellum?,yes,CLOSED
+879,./VQA_RAD Image Folder/synpic17848.jpg,Are the findings normal?,No,CLOSED
+880,./VQA_RAD Image Folder/synpic17848.jpg,Is this a normal image?,No,CLOSED
+883,./VQA_RAD Image Folder/synpic28180.jpg,Is this normal gallbladder finding?,no,CLOSED
+884,./VQA_RAD Image Folder/synpic49862.jpg,Does the lesion demonstrate ring enhancement?,Yes,CLOSED
+885,./VQA_RAD Image Folder/synpic49862.jpg,Is this lesion ring enhancing?,Yes,CLOSED
+887,./VQA_RAD Image Folder/synpic53097.jpg,Is there evidence of calcification?,No,CLOSED
+888,./VQA_RAD Image Folder/synpic53097.jpg,Is the mass calcified?,No,CLOSED
+891,./VQA_RAD Image Folder/synpic28180.jpg,Do you always recommend using both IV and oral contrast?,no,CLOSED
+892,./VQA_RAD Image Folder/synpic16407.jpg,Are the lungs hyperinflated?,Yes,CLOSED
+893,./VQA_RAD Image Folder/synpic16407.jpg,Do the lungs appear hyperinflated?,Yes,CLOSED
+898,./VQA_RAD Image Folder/synpic45914.jpg,Do you see dependent layering in the occipital horns of the lateral ventricles?,Yes,CLOSED
+899,./VQA_RAD Image Folder/synpic45914.jpg,Is there dependent layering in the occipital horns of the lateral ventricles?,Yes,CLOSED
+907,./VQA_RAD Image Folder/synpic54004.jpg,Are the enhanced muscles also enlarged?,yes,CLOSED
+908,./VQA_RAD Image Folder/synpic54004.jpg,Do the enhanced muscles appear enlarged?,yes,CLOSED
+913,./VQA_RAD Image Folder/synpic53033.jpg,Is there an acute infarction?,Yes,CLOSED
+914,./VQA_RAD Image Folder/synpic53033.jpg,Is this consistent with an acute infarction?,Yes,CLOSED
+915,./VQA_RAD Image Folder/synpic19853.jpg,Is this a CT?,yes,CLOSED
+923,./VQA_RAD Image Folder/synpic40520.jpg,Is the trachea located normally?,Yes,CLOSED
+924,./VQA_RAD Image Folder/synpic40520.jpg,Is the trachea midline?,Yes,CLOSED
+927,./VQA_RAD Image Folder/synpic52732.jpg,Is the lesion located in gray or white matter?,White matter,CLOSED
+928,./VQA_RAD Image Folder/synpic52732.jpg,Is the lesion seen in the gray or white matter?,White matter,CLOSED
+929,./VQA_RAD Image Folder/synpic45634.jpg,Are the findings normal?,No,CLOSED
+930,./VQA_RAD Image Folder/synpic45634.jpg,Is this image normal?,No,CLOSED
+932,./VQA_RAD Image Folder/synpic17848.jpg,Is this image best taken on expiration?,no,CLOSED
+933,./VQA_RAD Image Folder/synpic59131.jpg,Is this the axial plane?,yes,CLOSED
+937,./VQA_RAD Image Folder/synpic57813.jpg,Does the R vertebral artery appear normal?,No,CLOSED
+938,./VQA_RAD Image Folder/synpic57813.jpg,Is the Right vertebral artery normal?,No,CLOSED
+944,./VQA_RAD Image Folder/synpic22097.jpg,Do you see fluid in the left lung?,Yes,CLOSED
+945,./VQA_RAD Image Folder/synpic22097.jpg,Is there fluid in the left lung?,Yes,CLOSED
+948,./VQA_RAD Image Folder/synpic40520.jpg,Does the heart appear normal size?,No,CLOSED
+949,./VQA_RAD Image Folder/synpic40520.jpg,Is the width of the cardiac silhouette normal?,No,CLOSED
+954,./VQA_RAD Image Folder/synpic45914.jpg,Any evidence of epidural or subdural hematoma?,No,CLOSED
+955,./VQA_RAD Image Folder/synpic45914.jpg,Are there epidural or subdural bleeds as well?,No,CLOSED
+956,./VQA_RAD Image Folder/synpic53097.jpg,Is there evidence of hemorrhage?,No,CLOSED
+957,./VQA_RAD Image Folder/synpic53097.jpg,Is the mass hemorrhagic?,No,CLOSED
+960,./VQA_RAD Image Folder/synpic23631.jpg,Is this a CT of the abdomen?,no,CLOSED
+969,./VQA_RAD Image Folder/synpic60254.jpg,Is the image above oriented in the axial plane?,yes,CLOSED
+972,./VQA_RAD Image Folder/synpic32970.jpg,Are there any bone fractures present?,No,CLOSED
+973,./VQA_RAD Image Folder/synpic32970.jpg,Does the patient have any bone fractures?,No,CLOSED
+978,./VQA_RAD Image Folder/synpic27277.jpg,Are the patients' ribs symmetric on both sides?,No,CLOSED
+979,./VQA_RAD Image Folder/synpic27277.jpg,Is there symmetry of the patient's ribs on both sides?,No,CLOSED
+982,./VQA_RAD Image Folder/synpic42805.jpg,Is the patient a female or male?,Female,CLOSED
+988,./VQA_RAD Image Folder/synpic31256.jpg,Is the heart enlarged?,no,CLOSED
+989,./VQA_RAD Image Folder/synpic31256.jpg,Is the heart abnormally large?,no,CLOSED
+992,./VQA_RAD Image Folder/synpic31394.jpg,Is this image showing the chest?,yes,CLOSED
+994,./VQA_RAD Image Folder/synpic17153.jpg,Does this image show edema?,Yes,CLOSED
+995,./VQA_RAD Image Folder/synpic17153.jpg,Is there edema?,Yes,CLOSED
+1000,./VQA_RAD Image Folder/synpic57317.jpg,Is this taken in the axial plane?,yes,CLOSED
+1001,./VQA_RAD Image Folder/synpic24248.jpg,Are the colon walls thickened?,Yes,CLOSED
+1002,./VQA_RAD Image Folder/synpic24248.jpg,Are the walls of the colon thickened?,Yes,CLOSED
+1011,./VQA_RAD Image Folder/synpic31394.jpg,Is the image an CT scan?,no,CLOSED
+1012,./VQA_RAD Image Folder/synpic30273.jpg,Was this image taken with or without contrast?,With contrast,CLOSED
+1013,./VQA_RAD Image Folder/synpic30273.jpg,Was contrast used to take this image?,Yes,CLOSED
+1014,./VQA_RAD Image Folder/synpic27576.jpg,Did the patient ingest contrast prior to taking this image?,Yes,CLOSED
+1015,./VQA_RAD Image Folder/synpic27576.jpg,Was contrast used in this image?,Yes,CLOSED
+1016,./VQA_RAD Image Folder/synpic27576.jpg,Evidence of hemorrhage in the kidneys?,No,CLOSED
+1017,./VQA_RAD Image Folder/synpic27576.jpg,Is there any hemorrhage seen within the kidneys?,No,CLOSED
+1018,./VQA_RAD Image Folder/synpic37605.jpg,Does the lesion above enhance?,No,CLOSED
+1019,./VQA_RAD Image Folder/synpic37605.jpg,Is there enhancement of the lesion?,No,CLOSED
+1020,./VQA_RAD Image Folder/synpic51426.jpg,Is this a T1 weighted MRI?,no,CLOSED
+1023,./VQA_RAD Image Folder/synpic52828.jpg,Is the consistency of the abscess located in the left upper quadrant homogeneous or heterogeneous?,heterogeneous,CLOSED
+1024,./VQA_RAD Image Folder/synpic52828.jpg,Is the abscess in the left upper quadrant homogenous or heterogenous?,heterogeneous,CLOSED
+1025,./VQA_RAD Image Folder/synpic17145.jpg,Is there a pneumothorax seen in the above image?,No,CLOSED
+1026,./VQA_RAD Image Folder/synpic17145.jpg,Is there a pneumothorax present?,No,CLOSED
+1029,./VQA_RAD Image Folder/synpic23631.jpg,Is this a noncontrast CT?,yes,CLOSED
+1036,./VQA_RAD Image Folder/synpic17153.jpg,Does the image show midline shift?,yes,CLOSED
+1037,./VQA_RAD Image Folder/synpic17153.jpg,Is there midline shift?,yes,CLOSED
+1040,./VQA_RAD Image Folder/synpic31394.jpg,Does the heart look enlarged?,No,CLOSED
+1041,./VQA_RAD Image Folder/synpic31394.jpg,Is the heart enlarged?,No,CLOSED
+1045,./VQA_RAD Image Folder/synpic42805.jpg,Is the heart larger than normal?,No,CLOSED
+1046,./VQA_RAD Image Folder/synpic42805.jpg,Is the heart enlarged?,No,CLOSED
+1049,./VQA_RAD Image Folder/synpic51426.jpg,Does this image show midline shift?,Yes,CLOSED
+1050,./VQA_RAD Image Folder/synpic51426.jpg,Is there midline shift in this image?,Yes,CLOSED
+1058,./VQA_RAD Image Folder/synpic57317.jpg,Is there mass shift pathology?,No,CLOSED
+1059,./VQA_RAD Image Folder/synpic57317.jpg,Is there any mass shift?,No,CLOSED
+1062,./VQA_RAD Image Folder/synpic17738.jpg,Is the heart enlarged?,No,CLOSED
+1063,./VQA_RAD Image Folder/synpic17738.jpg,Is the heart abnormally large?,No,CLOSED
+1071,./VQA_RAD Image Folder/synpic17738.jpg,Is this a PA film?,yes,CLOSED
+1074,./VQA_RAD Image Folder/synpic32970.jpg,Are there multiple lesions in the chest of the above patient?,No,CLOSED
+1075,./VQA_RAD Image Folder/synpic32970.jpg,Does this patient have multiple lesions in their chest?,No,CLOSED
+1080,./VQA_RAD Image Folder/synpic24248.jpg,Does the image show pericolonic fat stranding?,yes,CLOSED
+1081,./VQA_RAD Image Folder/synpic24248.jpg,Is there pericolic fat stranding?,yes,CLOSED
+1082,./VQA_RAD Image Folder/synpic51426.jpg,Is this an image of the brain?,yes,CLOSED
+1086,./VQA_RAD Image Folder/synpic53287.jpg,Is this MRI with contrast or without contrast?,with contrast,CLOSED
+1087,./VQA_RAD Image Folder/synpic53287.jpg,Was this MRI taken with or without contrast?,with contrast,CLOSED
+1088,./VQA_RAD Image Folder/synpic31394.jpg,Are the pulmonary nodules diffuse in the chest or lateralized to one side?,Diffuse,CLOSED
+1089,./VQA_RAD Image Folder/synpic31394.jpg,Is the location of the pulmonary nodules diffuse or lateralized to one side?,Diffuse,CLOSED
+1090,./VQA_RAD Image Folder/synpic33481.jpg,Are the lesions only in one lobe?,No,CLOSED
+1091,./VQA_RAD Image Folder/synpic33481.jpg,Are the opacities confined to one lung lobe?,No,CLOSED
+1092,./VQA_RAD Image Folder/synpic29771.jpg,Is the lesion in the image enhancing?,No,CLOSED
+1093,./VQA_RAD Image Folder/synpic29771.jpg,Is the mass contrast-enhancing?,No,CLOSED
+1096,./VQA_RAD Image Folder/synpic46764.jpg,Is the cortex atrophied?,No,CLOSED
+1097,./VQA_RAD Image Folder/synpic46764.jpg,Is there cortical atrophy?,No,CLOSED
+1098,./VQA_RAD Image Folder/synpic22791.jpg,Is free air present in this image?,No,CLOSED
+1099,./VQA_RAD Image Folder/synpic22791.jpg,Is there free air in the abdomen?,No,CLOSED
+1100,./VQA_RAD Image Folder/synpic47974.jpg,Are these masses encompassing the aorta?,No,CLOSED
+1101,./VQA_RAD Image Folder/synpic47974.jpg,Are the liver masses growing around the aorta?,No,CLOSED
+1102,./VQA_RAD Image Folder/synpic38069.jpg,Are the ventricles enlarged?,Yes,CLOSED
+1103,./VQA_RAD Image Folder/synpic38069.jpg,Is the size of the ventricle abnormal?,Yes,CLOSED
+1105,./VQA_RAD Image Folder/synpic33331.jpg,Is this a mid-sagittal film?,no,CLOSED
+1106,./VQA_RAD Image Folder/synpic33429.jpg,Is there free air under the diaphragm?,No,CLOSED
+1107,./VQA_RAD Image Folder/synpic33429.jpg,Is there air in the abdominal cavity?,No,CLOSED
+1108,./VQA_RAD Image Folder/synpic16221.jpg,Is this an axial image?,no,CLOSED
+1109,./VQA_RAD Image Folder/synpic38069.jpg,Is a skull fracture present?,No,CLOSED
+1110,./VQA_RAD Image Folder/synpic38069.jpg,Is the skull fractured?,No,CLOSED
+1112,./VQA_RAD Image Folder/synpic22791.jpg,Is there a hypodense mass in the liver,Yes,CLOSED
+1117,./VQA_RAD Image Folder/synpic17675.jpg,Is there free air under the diaphragm?,No,CLOSED
+1118,./VQA_RAD Image Folder/synpic17675.jpg,Is subdiaphragmatic free air present?,No,CLOSED
+1119,./VQA_RAD Image Folder/synpic33302.jpg,Are there any consolidations present in the lungs?,No,CLOSED
+1120,./VQA_RAD Image Folder/synpic33302.jpg,Are there any pulmonary consolidations?,No,CLOSED
+1121,./VQA_RAD Image Folder/synpic16221.jpg,Is this patient male or female?,Female,CLOSED
+1123,./VQA_RAD Image Folder/synpic29795.jpg,Is the vertebrae fractured?,No,CLOSED
+1124,./VQA_RAD Image Folder/synpic29795.jpg,Is there a vertebral fracture?,No,CLOSED
+1126,./VQA_RAD Image Folder/synpic33331.jpg,Is the heart shadow abnormally large?,No,CLOSED
+1127,./VQA_RAD Image Folder/synpic33331.jpg,Is the cardiac silhouette enlarged?,No,CLOSED
+1128,./VQA_RAD Image Folder/synpic24350.jpg,Is there a pneumothorax?,No,CLOSED
+1129,./VQA_RAD Image Folder/synpic24350.jpg,Is a pneumothorax present?,No,CLOSED
+1130,./VQA_RAD Image Folder/synpic45610.jpg,Is the trachea normal?,No,CLOSED
+1131,./VQA_RAD Image Folder/synpic45610.jpg,Is the trachea midline?,Yes,CLOSED
+1132,./VQA_RAD Image Folder/synpic16221.jpg,Is there pneumothorax?,No,CLOSED
+1134,./VQA_RAD Image Folder/synpic37275.jpg,Is the pelvis of the left kidney dilated?,No,CLOSED
+1135,./VQA_RAD Image Folder/synpic37275.jpg,Is the left renal pelvis dilated?,No,CLOSED
+1137,./VQA_RAD Image Folder/synpic29771.jpg,Is the bowel perforated?,No,CLOSED
+1138,./VQA_RAD Image Folder/synpic29771.jpg,Is there bowel perforation present?,No,CLOSED
+1139,./VQA_RAD Image Folder/synpic46764.jpg,Can the white and gray matter be differentiated?,Yes,CLOSED
+1140,./VQA_RAD Image Folder/synpic46764.jpg,Is there good gray-white matter differentiation?,Yes,CLOSED
+1141,./VQA_RAD Image Folder/synpic33429.jpg,Is there a pneumothorax present?,No,CLOSED
+1142,./VQA_RAD Image Folder/synpic33429.jpg,Is there free air in the thorax?,No,CLOSED
+1143,./VQA_RAD Image Folder/synpic17675.jpg,Are there cilia present at the level of alveoli?,no,CLOSED
+1145,./VQA_RAD Image Folder/synpic33331.jpg,Are any of the ribs fractured?,No,CLOSED
+1146,./VQA_RAD Image Folder/synpic33331.jpg,Are there rib fractures present?,No,CLOSED
+1147,./VQA_RAD Image Folder/synpic33481.jpg,Does a blocked alveoli cause a V/Q mismatch?,yes,CLOSED
+1150,./VQA_RAD Image Folder/synpic50958.jpg,Can a mass in the pancreatic head cause a liver injury?,yes,CLOSED
+1153,./VQA_RAD Image Folder/synpic20375.jpg,Are the ventricles enlarged?,No,CLOSED
+1154,./VQA_RAD Image Folder/synpic20375.jpg,Is there ventricular enlargement?,No,CLOSED
+1157,./VQA_RAD Image Folder/synpic37275.jpg,Does the liver show an enhancing mass or lesion?,No,CLOSED
+1158,./VQA_RAD Image Folder/synpic37275.jpg,Is there an enhancing lesion in the liver?,No,CLOSED
+1163,./VQA_RAD Image Folder/synpic29795.jpg,Is the mass surrounding the aorta?,No,CLOSED
+1164,./VQA_RAD Image Folder/synpic29795.jpg,Is the aorta encompassed by the mass?,No,CLOSED
+1170,./VQA_RAD Image Folder/synpic16221.jpg,Is the trachea deviated from midline?,No,CLOSED
+1171,./VQA_RAD Image Folder/synpic16221.jpg,Is there tracheal deviation?,No,CLOSED
+1177,./VQA_RAD Image Folder/synpic17675.jpg,Can x rays be used to identify liver lesions?,no,CLOSED
+1180,./VQA_RAD Image Folder/synpic50958.jpg,Is the pancreatic mass enhancing?,No,CLOSED
+1181,./VQA_RAD Image Folder/synpic50958.jpg,Is the mass in the pancreas enhancing?,No,CLOSED
+1183,./VQA_RAD Image Folder/synpic50958.jpg,Can CT be used to assess soft tissues?,yes,CLOSED
+1184,./VQA_RAD Image Folder/synpic33481.jpg,Are the hemidiaphragms flattened?,No,CLOSED
+1185,./VQA_RAD Image Folder/synpic33481.jpg,Is the diaphragm flattened on either side,No,CLOSED
+1186,./VQA_RAD Image Folder/synpic29795.jpg,Is the bowel perforated?,No,CLOSED
+1187,./VQA_RAD Image Folder/synpic29795.jpg,Is there sign of perforated bowel?,No,CLOSED
+1190,./VQA_RAD Image Folder/synpic20626.jpg,Are any fractures present?,No,CLOSED
+1191,./VQA_RAD Image Folder/synpic20626.jpg,Is there a skull fracture?,No,CLOSED
+1192,./VQA_RAD Image Folder/synpic59935.jpg,Is there a skull fracture present?,No,CLOSED
+1193,./VQA_RAD Image Folder/synpic59935.jpg,Is the skull fractured?,No,CLOSED
+1194,./VQA_RAD Image Folder/synpic37275.jpg,Is this a coronal section?,no,CLOSED
+1195,./VQA_RAD Image Folder/synpic29771.jpg,Are there any skeletal joints in the CT?,No,CLOSED
+1197,./VQA_RAD Image Folder/synpic45610.jpg,Is the cardiac silhouette enlarged?,No,CLOSED
+1198,./VQA_RAD Image Folder/synpic45610.jpg,Is the heart size abnormal,No,CLOSED
+1199,./VQA_RAD Image Folder/synpic45544.jpg,Is there a subarachnoid bleed in the image?,No,CLOSED
+1200,./VQA_RAD Image Folder/synpic45544.jpg,Is a subarachnoid bleed present?,No,CLOSED
+1203,./VQA_RAD Image Folder/synpic33481.jpg,Can a patient with a metal implant get a CXR?,yes,CLOSED
+1204,./VQA_RAD Image Folder/synpic28569.jpg,Does the right kidney show signs of hydronephrosis?,No,CLOSED
+1205,./VQA_RAD Image Folder/synpic28569.jpg,Is the right kidney abnormal here?,No,CLOSED
+1206,./VQA_RAD Image Folder/synpic20375.jpg,Is the lesion on the left or right?,Right,CLOSED
+1208,./VQA_RAD Image Folder/synpic33481.jpg,Is the aorta abnormally wide?,No,CLOSED
+1209,./VQA_RAD Image Folder/synpic33481.jpg,Is the aortic knob widened?,No,CLOSED
+1210,./VQA_RAD Image Folder/synpic24350.jpg,Is the trachea normal?,Yes,CLOSED
+1211,./VQA_RAD Image Folder/synpic24350.jpg,Is the trachea midline?,Yes,CLOSED
+1214,./VQA_RAD Image Folder/synpic56116.jpg,Are there skull fractures present?,No,CLOSED
+1215,./VQA_RAD Image Folder/synpic56116.jpg,Is the skull fractured?,No,CLOSED
+1216,./VQA_RAD Image Folder/synpic34922.jpg,Is there sign of a skull fracture?,No,CLOSED
+1217,./VQA_RAD Image Folder/synpic34922.jpg,Is the skull fractured?,No,CLOSED
+1218,./VQA_RAD Image Folder/synpic45544.jpg,Are the cortexes atrophied here?,No,CLOSED
+1219,./VQA_RAD Image Folder/synpic45544.jpg,Is cortical atrophy present?,No,CLOSED
+1220,./VQA_RAD Image Folder/synpic17675.jpg,Is there a pneumothorax?,No,CLOSED
+1221,./VQA_RAD Image Folder/synpic17675.jpg,Is a pneuomothorax present?,No,CLOSED
+1222,./VQA_RAD Image Folder/synpic57237.jpg,Is the skull fractured?,No,CLOSED
+1223,./VQA_RAD Image Folder/synpic57237.jpg,Is there a skull fracture?,No,CLOSED
+1226,./VQA_RAD Image Folder/synpic33302.jpg,Does this image show a pneumothorax?,No,CLOSED
+1227,./VQA_RAD Image Folder/synpic33302.jpg,Is there a pneumothorax present?,No,CLOSED
+1228,./VQA_RAD Image Folder/synpic26413.jpg,Are the clavicles fractured?,No,CLOSED
+1229,./VQA_RAD Image Folder/synpic26413.jpg,Is a clavicular fracture present?,No,CLOSED
+1230,./VQA_RAD Image Folder/synpic28569.jpg,Is the liver lacerated?,No,CLOSED
+1231,./VQA_RAD Image Folder/synpic28569.jpg,Is there damage to the liver?,No,CLOSED
+1234,./VQA_RAD Image Folder/synpic24350.jpg,Is a pleural effusion present?,No,CLOSED
+1235,./VQA_RAD Image Folder/synpic24350.jpg,Is there a pleural effusion?,No,CLOSED
+1236,./VQA_RAD Image Folder/synpic45610.jpg,Are the hemidiaphragms flattened?,No,CLOSED
+1237,./VQA_RAD Image Folder/synpic45610.jpg,Is the diaphragm flat on either side?,No,CLOSED
+1238,./VQA_RAD Image Folder/synpic40426.jpg,Is this in the coronal plane?,no,CLOSED
+1239,./VQA_RAD Image Folder/synpic27646.jpg,Is there lymphadenopathy?,No,CLOSED
+1240,./VQA_RAD Image Folder/synpic27646.jpg,Is lymphadenopathy present?,No,CLOSED
+1241,./VQA_RAD Image Folder/synpic53207.jpg,Are the ventricles unaltered?,No,CLOSED
+1242,./VQA_RAD Image Folder/synpic53207.jpg,Are the ventricles normal?,No,CLOSED
+1243,./VQA_RAD Image Folder/synpic55583.jpg,Is there any abnormality in this image?,Yes,CLOSED
+1244,./VQA_RAD Image Folder/synpic55583.jpg,Are there lesions in this image?,Yes,CLOSED
+1247,./VQA_RAD Image Folder/synpic31217.jpg,Is this an MRI?,no,CLOSED
+1252,./VQA_RAD Image Folder/synpic45364.jpg,Is the mass heterogenous?,Yes,CLOSED
+1253,./VQA_RAD Image Folder/synpic45364.jpg,Is the mass varied?,Yes,CLOSED
+1254,./VQA_RAD Image Folder/synpic55583.jpg,Is there mass effect seen on this image?,Yes,CLOSED
+1255,./VQA_RAD Image Folder/synpic55583.jpg,Is there bulging of structures in this image?,Yes,CLOSED
+1256,./VQA_RAD Image Folder/synpic27646.jpg,Are there clearly defined cardiac borders in this image?,yes,CLOSED
+1266,./VQA_RAD Image Folder/synpic51212.jpg,Is there edema present near the lesion?,Yes,CLOSED
+1267,./VQA_RAD Image Folder/synpic51212.jpg,Is there fluid accumulation near the lesion?,Yes,CLOSED
+1268,./VQA_RAD Image Folder/synpic24878.jpg,Are there abnormal findings?,Yes,CLOSED
+1269,./VQA_RAD Image Folder/synpic24878.jpg,Is anything irregular in this image?,Yes,CLOSED
+1272,./VQA_RAD Image Folder/synpic31217.jpg,Is this an image of normal physiology?,No,CLOSED
+1273,./VQA_RAD Image Folder/synpic31217.jpg,Is this patient healthy?,No,CLOSED
+1279,./VQA_RAD Image Folder/synpic27646.jpg,Is there a localized mass?,No,CLOSED
+1280,./VQA_RAD Image Folder/synpic27646.jpg,Is there a focal mass present?,No,CLOSED
+1281,./VQA_RAD Image Folder/synpic18250.jpg,Are the airway walls thickened in the bases?,Yes,CLOSED
+1282,./VQA_RAD Image Folder/synpic18250.jpg,Is there increased airway wall thickening of the bilateral bases?,Yes,CLOSED
+1283,./VQA_RAD Image Folder/synpic29263.jpg,Is the heart enlarged?,No,CLOSED
+1284,./VQA_RAD Image Folder/synpic29263.jpg,Is there cardiomegaly?,No,CLOSED
+1285,./VQA_RAD Image Folder/synpic31217.jpg,Are there abnormalities seen in the lungs?,yes,CLOSED
+1290,./VQA_RAD Image Folder/synpic18250.jpg,Are there abnormalities?,Yes,CLOSED
+1291,./VQA_RAD Image Folder/synpic18250.jpg,Is anything wrong in this image?,Yes,CLOSED
+1292,./VQA_RAD Image Folder/synpic32081.jpg,Is anything wrong in the image?,Yes,CLOSED
+1293,./VQA_RAD Image Folder/synpic32081.jpg,Is there an abnormality?,Yes,CLOSED
+1294,./VQA_RAD Image Folder/synpic48091.jpg,Are there other abnormalities besides the mass in the temporal horn?,Yes,CLOSED
+1295,./VQA_RAD Image Folder/synpic48091.jpg,"Besides the mass in the temporal horn, are there other enhancements in the image?",Yes,CLOSED
+1297,./VQA_RAD Image Folder/synpic34054.jpg,Is there air trapped in the body?,No,CLOSED
+1298,./VQA_RAD Image Folder/synpic34054.jpg,Is there free air present?,No,CLOSED
+1301,./VQA_RAD Image Folder/synpic29263.jpg,Are there pulmonary findings?,No,CLOSED
+1302,./VQA_RAD Image Folder/synpic29263.jpg,Is there any abnormality in the lungs?,No,CLOSED
+1305,./VQA_RAD Image Folder/synpic51212.jpg,Is this image in the transverse plane?,yes,CLOSED
+1306,./VQA_RAD Image Folder/synpic29263.jpg,Are there any pulmonary findings?,No,CLOSED
+1307,./VQA_RAD Image Folder/synpic29263.jpg,Are the lungs affected?,No,CLOSED
+1308,./VQA_RAD Image Folder/synpic55583.jpg,In which lobe are the lesions?,Bilateral frontal lobes,CLOSED
+1311,./VQA_RAD Image Folder/synpic55583.jpg,Is the gyral enhancement?,yes,CLOSED
+1318,./VQA_RAD Image Folder/synpic47020.jpg,Is the mass hyperintense or hypointense?,Hyperintense,CLOSED
+1321,./VQA_RAD Image Folder/synpic27646.jpg,Is this an MRI?,no,CLOSED
+1322,./VQA_RAD Image Folder/synpic40426.jpg,Is the mass heterogenous?,Yes,CLOSED
+1323,./VQA_RAD Image Folder/synpic40426.jpg,Is the mass heterogenous in consistency?,Yes,CLOSED
+1324,./VQA_RAD Image Folder/synpic45364.jpg,Are there abnormal findings?,Yes,CLOSED
+1325,./VQA_RAD Image Folder/synpic45364.jpg,Is anything not normal in the image?,Yes,CLOSED
+1326,./VQA_RAD Image Folder/synpic53207.jpg,Are there abnormalities with in the contrast between white and grey matter?,Yes,CLOSED
+1327,./VQA_RAD Image Folder/synpic53207.jpg,Is the gray-white matter junction altered?,Yes,CLOSED
+1328,./VQA_RAD Image Folder/synpic34054.jpg,Is there evidence of inflammation?,Yes,CLOSED
+1329,./VQA_RAD Image Folder/synpic34054.jpg,Is any structure inflamed?,Yes,CLOSED
+1332,./VQA_RAD Image Folder/synpic53207.jpg,Is the image in the axial plane?,yes,CLOSED
+1337,./VQA_RAD Image Folder/synpic55583.jpg,Is this a T1 weighted image?,no,CLOSED
+1338,./VQA_RAD Image Folder/synpic31757.jpg,Is the right renal vein visualized?,No,CLOSED
+1339,./VQA_RAD Image Folder/synpic31757.jpg,Is it possible to identify the right renal vein?,No,CLOSED
+1340,./VQA_RAD Image Folder/synpic25105.jpg,Are the kidneys visible in this image?,yes,CLOSED
+1341,./VQA_RAD Image Folder/synpic22794.jpg,Is air visible in the bowels?,yes,CLOSED
+1342,./VQA_RAD Image Folder/synpic22794.jpg,Is there air in the bowel?,yes,CLOSED
+1348,./VQA_RAD Image Folder/synpic28210.jpg,Are the kidneys visualized?,yes,CLOSED
+1349,./VQA_RAD Image Folder/synpic28210.jpg,Can you see the kidneys,yes,CLOSED
+1350,./VQA_RAD Image Folder/synpic100176.jpg,Is this a PA or AP film?,PA,CLOSED
+1354,./VQA_RAD Image Folder/synpic52988.jpg,Is the heart enlarged?,Yes,CLOSED
+1355,./VQA_RAD Image Folder/synpic52988.jpg,Is cardiomegaly present?,Yes,CLOSED
+1359,./VQA_RAD Image Folder/synpic24967.jpg,Are gallstones identifiable?,Yes,CLOSED
+1362,./VQA_RAD Image Folder/synpic28987.jpg,Is there fluid in the lungs?,No,CLOSED
+1363,./VQA_RAD Image Folder/synpic28987.jpg,Is a pleural effusion present?,No,CLOSED
+1364,./VQA_RAD Image Folder/synpic25105.jpg,Is this an axial cut?,Yes,CLOSED
+1365,./VQA_RAD Image Folder/synpic42210.jpg,Is the trachea deviated?,yes,CLOSED
+1366,./VQA_RAD Image Folder/synpic42210.jpg,Is tracheal deviation present?,yes,CLOSED
+1369,./VQA_RAD Image Folder/synpic28210.jpg,Is air present in the bowels?,yes,CLOSED
+1370,./VQA_RAD Image Folder/synpic28210.jpg,Is there bowel gas?,yes,CLOSED
+1371,./VQA_RAD Image Folder/synpic52988.jpg,Are patchy infiltrates depicted?,Yes,CLOSED
+1372,./VQA_RAD Image Folder/synpic52988.jpg,Are there patchy infiltrates present?,Yes,CLOSED
+1375,./VQA_RAD Image Folder/synpic100176.jpg,Are the margins of the cardiac silhouette normal?,No,CLOSED
+1376,./VQA_RAD Image Folder/synpic100176.jpg,Is the heart border normal?,No,CLOSED
+1377,./VQA_RAD Image Folder/synpic23008.jpg,Is this an axial plane,yes,CLOSED
+1378,./VQA_RAD Image Folder/synpic32981.jpg,Is there intrahepatic ductal dilatation?,yes,CLOSED
+1379,./VQA_RAD Image Folder/synpic32981.jpg,Is intrahepatic ductal dilatation present?,yes,CLOSED
+1382,./VQA_RAD Image Folder/synpic28718.jpg,Are air fluid levels depicted in this image?,Yes,CLOSED
+1383,./VQA_RAD Image Folder/synpic28718.jpg,Is there an air fluid level present?,Yes,CLOSED
+1388,./VQA_RAD Image Folder/synpic25105.jpg,Is there air in the bowel?,yes,CLOSED
+1389,./VQA_RAD Image Folder/synpic25105.jpg,Is air present in the bowel?,yes,CLOSED
+1394,./VQA_RAD Image Folder/synpic100176.jpg,Is there evidence of a pneumoperitoneum?,no,CLOSED
+1395,./VQA_RAD Image Folder/synpic100176.jpg,Is there free air underneath the diaphragm?,no,CLOSED
+1398,./VQA_RAD Image Folder/synpic28987.jpg,Is cardiomegaly shown?,yes,CLOSED
+1399,./VQA_RAD Image Folder/synpic28987.jpg,Is the heart enlarged?,yes,CLOSED
+1405,./VQA_RAD Image Folder/synpic24967.jpg,Can you see kidneys in this image,yes,CLOSED
+1411,./VQA_RAD Image Folder/synpic24967.jpg,Is there contrast in this image,yes,CLOSED
+1412,./VQA_RAD Image Folder/synpic24967.jpg,Is pericholecystic inflammation present?,yes,CLOSED
+1418,./VQA_RAD Image Folder/synpic53867.jpg,Does this image use contrast or not?,contrast,CLOSED
+1419,./VQA_RAD Image Folder/synpic53867.jpg,Does this CT have contrast or no contrast?,contrast,CLOSED
+1422,./VQA_RAD Image Folder/synpic23648.jpg,Is the liver cirrhotic?,yes,CLOSED
+1428,./VQA_RAD Image Folder/synpic31757.jpg,Are the borders of the mass well-defined ?,No,CLOSED
+1429,./VQA_RAD Image Folder/synpic31757.jpg,Are the borders of the mass well-defined and is the interior of the mass homogenous?,No,CLOSED
+1430,./VQA_RAD Image Folder/synpic31757.jpg,is the interior of the mass homogenous?,No,CLOSED
+1431,./VQA_RAD Image Folder/synpic31757.jpg,Is the mass well circumscribed?,No,CLOSED
+1432,./VQA_RAD Image Folder/synpic31757.jpg,Is the mass homogenous?,No,CLOSED
+1433,./VQA_RAD Image Folder/synpic31757.jpg,Is the mass well circumscribed and homogenous?,No,CLOSED
+1438,./VQA_RAD Image Folder/synpic42210.jpg,Is this a PA film?,yes,CLOSED
+1440,./VQA_RAD Image Folder/synpic28718.jpg,Is this an axial plane?,yes,CLOSED
+1441,./VQA_RAD Image Folder/synpic23648.jpg,Is this a CT image?,yes,CLOSED
+1446,./VQA_RAD Image Folder/synpic33892.jpg,Are there multiple septations within the cyst?,yes,CLOSED
+1447,./VQA_RAD Image Folder/synpic33892.jpg,Is the cyst complex?,yes,CLOSED
+1451,./VQA_RAD Image Folder/synpic25105.jpg,Is there contrast in this image?,yes,CLOSED
+1452,./VQA_RAD Image Folder/synpic32981.jpg,Is there evidence of mesenteric lymphadenopathy?,yes,CLOSED
+1453,./VQA_RAD Image Folder/synpic32981.jpg,Is mesenteric lymphadenopathy present?,yes,CLOSED
+1456,./VQA_RAD Image Folder/synpic24967.jpg,Is the right conal fascia inflammed?,yes,CLOSED
+1457,./VQA_RAD Image Folder/synpic24967.jpg,Is inflammation present at the right conal fascia?,yes,CLOSED
+1463,./VQA_RAD Image Folder/synpic25105.jpg,Are liver findings normal?,yes,CLOSED
+1464,./VQA_RAD Image Folder/synpic25105.jpg,Does the liver look normal?,yes,CLOSED
+1468,./VQA_RAD Image Folder/synpic23008.jpg,Is there air outside the bowel walls?,No,CLOSED
+1469,./VQA_RAD Image Folder/synpic23008.jpg,Is pneumoperitoneum evident?,No,CLOSED
+1470,./VQA_RAD Image Folder/synpic31248.jpg,Is there hilar adenopathy?,Yes,CLOSED
+1471,./VQA_RAD Image Folder/synpic52988.jpg,Is the ET tube properly placed?,Yes,CLOSED
+1472,./VQA_RAD Image Folder/synpic32136.jpg,Is there perinephric fat stranding?,Yes,CLOSED
+1475,./VQA_RAD Image Folder/synpic60254.jpg,Is this a singular or multilobulated lesion?,multilobulated,CLOSED
+1476,./VQA_RAD Image Folder/synpic15006.jpg,Is there cardiomegaly?,yes,CLOSED
+1477,./VQA_RAD Image Folder/synpic31962.jpg,Is the air under the diaphragm pathologic?,No,CLOSED
+1478,./VQA_RAD Image Folder/synpic31962.jpg,Is there free air under the diaphragm?,No,CLOSED
+1479,./VQA_RAD Image Folder/synpic46062.jpg,Are the sulci visible in this image?,No,CLOSED
+1481,./VQA_RAD Image Folder/synpic17664.jpg,Is the trachea midline?,Yes,CLOSED
+1482,./VQA_RAD Image Folder/synpic17675.jpg,Are there any fractures in this image?,No,CLOSED
+1483,./VQA_RAD Image Folder/synpic22967.jpg,Was the patient given IV contrast?,Yes,CLOSED
+1484,./VQA_RAD Image Folder/synpic22967.jpg,Is there contrast in the patient's vasculature?,Yes,CLOSED
+1485,./VQA_RAD Image Folder/synpic49914.jpg,Is there pleural thickening in the R lung?,Yes,CLOSED
+1486,./VQA_RAD Image Folder/synpic33889.jpg,Is there biliary duct dilation?,Yes,CLOSED
+1487,./VQA_RAD Image Folder/synpic22874.jpg,Is IV contrast used?,yes,CLOSED
+1489,./VQA_RAD Image Folder/synpic54391.jpg,Is this process bilateral?,yes,CLOSED
+1490,./VQA_RAD Image Folder/synpic42157.jpg,Is the sigmoid colon visualized at this axial section?,Yes,CLOSED
+1491,./VQA_RAD Image Folder/synpic33102.jpg,Is there a pneumothorax?,yes,CLOSED
+1492,./VQA_RAD Image Folder/synpic46720.jpg,Is the abnormality hyper intense?,Yes,CLOSED
+1493,./VQA_RAD Image Folder/synpic42307.jpg,Is there ring-enhancement?,Yes,CLOSED
+1494,./VQA_RAD Image Folder/synpic45364.jpg,Is there air in the lesion?,No,CLOSED
+1497,./VQA_RAD Image Folder/synpic40596.jpg,Is this a normal liver?,no,CLOSED
+1498,./VQA_RAD Image Folder/synpic27198.jpg,Is there contrast used?,yes,CLOSED
+1499,./VQA_RAD Image Folder/synpic34713.jpg,Is there contrast in the patient's arteries and veins?,Yes,CLOSED
+1501,./VQA_RAD Image Folder/synpic9872.jpg,Is there a shift of midline structures?,No,CLOSED
+1502,./VQA_RAD Image Folder/synpic38069.jpg,Is the lesion hyperdense?,No,CLOSED
+1504,./VQA_RAD Image Folder/synpic47783.jpg,Is the air under the diaphragm pathologic?,No,CLOSED
+1505,./VQA_RAD Image Folder/synpic47783.jpg,Is there free air under the diaphragm?,No,CLOSED
+1506,./VQA_RAD Image Folder/synpic34947.jpg,Are the cerebellar infarcts hyper attenuated?,Yes,CLOSED
+1507,./VQA_RAD Image Folder/synpic51872.jpg,Is this patient intubated?,no,CLOSED
+1509,./VQA_RAD Image Folder/synpic27601.jpg,Is the spleen present?,Yes,CLOSED
+1515,./VQA_RAD Image Folder/synpic22037.jpg,Is there a rib fracture?,No,CLOSED
+1516,./VQA_RAD Image Folder/synpic52767.jpg,Are there decreased lung markings in the right upper lung field?,Yes,CLOSED
+1517,./VQA_RAD Image Folder/synpic57368.jpg,Is there an brain bleed?,No,CLOSED
+1519,./VQA_RAD Image Folder/synpic20260.jpg,Is the aorta size abnormal?,No,CLOSED
+1520,./VQA_RAD Image Folder/synpic20260.jpg,Is the aorta dilated?,No,CLOSED
+1521,./VQA_RAD Image Folder/synpic40520.jpg,Are there increased interstitial markings?,Yes,CLOSED
+1522,./VQA_RAD Image Folder/synpic40426.jpg,Is the mass in the left or right side?,Left,CLOSED
+1524,./VQA_RAD Image Folder/synpic46943.jpg,Is the corpus callosum involved?,Yes,CLOSED
+1527,./VQA_RAD Image Folder/synpic46976.jpg,Is there pneumoperitoneum?,no,CLOSED
+1528,./VQA_RAD Image Folder/synpic34515.jpg,Is there contrast in the patient's small bowel?,Yes,CLOSED
+1530,./VQA_RAD Image Folder/synpic48714.jpg,Is there grey-white matter differentiation?,Yes,CLOSED
+1532,./VQA_RAD Image Folder/synpic34922.jpg,Is there any lesion in the ventricles?,Yes,CLOSED
+1533,./VQA_RAD Image Folder/synpic19477.jpg,What do the two small hyperintensities indicate?,Yes,CLOSED
+1534,./VQA_RAD Image Folder/synpic42290.jpg,Is the abdominal aorta within normal size limits?,Yes,CLOSED
+1535,./VQA_RAD Image Folder/synpic56799.jpg,Is the lesion on the right or left side of the brain?,Right,CLOSED
+1536,./VQA_RAD Image Folder/synpic24350.jpg,Is there cardiac enlargement?,Yes,CLOSED
+1537,./VQA_RAD Image Folder/synpic21044.jpg,Is there bilateral hilar enlargement?,Yes,CLOSED
+1538,./VQA_RAD Image Folder/synpic39757.jpg,Are the orbits in view of this image?,Yes,CLOSED
+1540,./VQA_RAD Image Folder/synpic39141.jpg,Is there ectatic or aneurysmal enlargement of the abdominal aorta?,No,CLOSED
+1541,./VQA_RAD Image Folder/synpic22286.jpg,Are the kidneys hyper attenuated?,Yes,CLOSED
+1542,./VQA_RAD Image Folder/synpic45039.jpg,Is there a fracture in the vertebrae seen?,no,CLOSED
+1543,./VQA_RAD Image Folder/synpic28210.jpg,Is the aorta visualized?,yes,CLOSED
+1544,./VQA_RAD Image Folder/synpic24878.jpg,Can the patient's encephalon be seen in this image?,No,CLOSED
+1547,./VQA_RAD Image Folder/synpic19782.jpg,Are the clavicles fractured?,No,CLOSED
+1548,./VQA_RAD Image Folder/synpic31400.jpg,Is this an abnormal film?,Yes,CLOSED
+1549,./VQA_RAD Image Folder/synpic31400.jpg,Is there a cavitary lesion?,Yes,CLOSED
+1553,./VQA_RAD Image Folder/synpic31256.jpg,Is there a pneumothorax present?,No,CLOSED
+1554,./VQA_RAD Image Folder/synpic33689.jpg,Is the contrast in the bowels or the vasculature?,In the vasculature,CLOSED
+1555,./VQA_RAD Image Folder/synpic23008.jpg,Is pneumo intestinalis present?,yes,CLOSED
+1556,./VQA_RAD Image Folder/synpic19232.jpg,Is the heart enlarged?,Yes,CLOSED
+1558,./VQA_RAD Image Folder/synpic51212.jpg,Is there bleeding in the brain?,No,CLOSED
+1559,./VQA_RAD Image Folder/synpic100228.jpg,Is there evidence of a pleural effusion?,No,CLOSED
+1561,./VQA_RAD Image Folder/synpic52248.jpg,Is this image abnormal?,Yes,CLOSED
+1562,./VQA_RAD Image Folder/synpic59131.jpg,Is there restricted diffusion?,no,CLOSED
+1563,./VQA_RAD Image Folder/synpic56061.jpg,Were both sides affected?,yes,CLOSED
+1567,./VQA_RAD Image Folder/synpic60703.jpg,Are the lateral ventricles viewed in this section?,Yes,CLOSED
+1570,./VQA_RAD Image Folder/synpic24729.jpg,Is there evidence of free peritoneal fluid?,No,CLOSED
+1571,./VQA_RAD Image Folder/synpic40464.jpg,Is the liver abnormal?,No,CLOSED
+1572,./VQA_RAD Image Folder/synpic56841.jpg,Is the cerebellum seen on this axial section?,No,CLOSED
+1574,./VQA_RAD Image Folder/synpic29795.jpg,Is there bone in the top of the image?,No,CLOSED
+1576,./VQA_RAD Image Folder/synpic17693.jpg,Is the image normal?,No,CLOSED
+1577,./VQA_RAD Image Folder/synpic22828.jpg,Is the left renal cyst uniform?,Yes,CLOSED
+1579,./VQA_RAD Image Folder/synpic40500.jpg,Is there blurring of the grey-white matter junction?,No,CLOSED
+1580,./VQA_RAD Image Folder/synpic33302.jpg,Is there a calcification on the upper left lobe?,No,CLOSED
+1581,./VQA_RAD Image Folder/synpic53033.jpg,Is this image abnormal?,Yes,CLOSED
+1583,./VQA_RAD Image Folder/synpic32727.jpg,Is there evidence of pneumoperitoneum?,No,CLOSED
+1584,./VQA_RAD Image Folder/synpic51926.jpg,Is there hydronephrosis in the patient's kidneys?,No,CLOSED
+1586,./VQA_RAD Image Folder/synpic49862.jpg,Is this image abnormal?,Yes,CLOSED
+1588,./VQA_RAD Image Folder/synpic25105.jpg,Are the kidney present?,yes,CLOSED
+1589,./VQA_RAD Image Folder/synpic31955.jpg,Are the clavicles broken?,No,CLOSED
+1591,./VQA_RAD Image Folder/synpic27646.jpg,Is there an air-fluid level?,No,CLOSED
+1592,./VQA_RAD Image Folder/synpic27402.jpg,IS there anything wrong with the lungs?,No,CLOSED
+1593,./VQA_RAD Image Folder/synpic23989.jpg,Is there a chest tube placed?,No,CLOSED
+1595,./VQA_RAD Image Folder/synpic50848.jpg,Is this picture abnormal?,Yes,CLOSED
+1598,./VQA_RAD Image Folder/synpic31116.jpg,Is this image abnormal?,yes,CLOSED
+1599,./VQA_RAD Image Folder/synpic53207.jpg,Are the ventricles smaller than normal?,Yes,CLOSED
+1600,./VQA_RAD Image Folder/synpic39088.jpg,Is there evidence of pneumoperitoneum?,Yes,CLOSED
+1601,./VQA_RAD Image Folder/synpic23648.jpg,Was contrast used?,yes,CLOSED
+1602,./VQA_RAD Image Folder/synpic26158.jpg,Is the mass heterogeneous or homogeneous in appearance?,Heterogeneous,CLOSED
+1603,./VQA_RAD Image Folder/synpic48091.jpg,Is there a fracture of the skull?,No,CLOSED
+1605,./VQA_RAD Image Folder/synpic38630.jpg,Is this a contrast-enhanced CT?,Yes,CLOSED
+1606,./VQA_RAD Image Folder/synpic12210.jpg,Are nodules present in both lungs?,yes,CLOSED
+1607,./VQA_RAD Image Folder/synpic18651.jpg,Is the heart greater than 50% of the chest diameter,yes,CLOSED
+1608,./VQA_RAD Image Folder/synpic59356.jpg,Is this image normal?,No,CLOSED
+1610,./VQA_RAD Image Folder/synpic19605.jpg,Are the structures in the pancreas cystic or solid?,Cystic,CLOSED
+1612,./VQA_RAD Image Folder/synpic18250.jpg,Is there consolidation in the lungs?,No,CLOSED
+1614,./VQA_RAD Image Folder/synpic24967.jpg,Is the gallbladder wall thickened?,yes,CLOSED
+1615,./VQA_RAD Image Folder/synpic29263.jpg,Is there an air-fluid level?,No,CLOSED
+1616,./VQA_RAD Image Folder/synpic54004.jpg,Is the finding normal?,No,CLOSED
+1618,./VQA_RAD Image Folder/synpic29771.jpg,Is there free air in the abdomen?,No,CLOSED
+1619,./VQA_RAD Image Folder/synpic32108.jpg,Is the liver normal?,Yes,CLOSED
+1620,./VQA_RAD Image Folder/synpic48749.jpg,Is there mass effect?,Yes,CLOSED
+1621,./VQA_RAD Image Folder/synpic31217.jpg,Is there a nodule in the left lung?,No,CLOSED
+1623,./VQA_RAD Image Folder/synpic55245.jpg,Is there contrast in the vasculature?,No,CLOSED
+1624,./VQA_RAD Image Folder/synpic25534.jpg,Was this patient given IV contrast?,Yes,CLOSED
+1626,./VQA_RAD Image Folder/synpic50958.jpg,Are any intestinal abnormalities present?,No,CLOSED
+1627,./VQA_RAD Image Folder/synpic23803.jpg,Is there a pneumothorax present?,Yes,CLOSED
+1628,./VQA_RAD Image Folder/synpic16174.jpg,Are there EKG leads on this patient?,Yes,CLOSED
+1629,./VQA_RAD Image Folder/synpic26413.jpg,Is the stomach visualized here?,No,CLOSED
+1630,./VQA_RAD Image Folder/synpic20626.jpg,Is the lesion uniform in density?,No,CLOSED
+1631,./VQA_RAD Image Folder/synpic41325.jpg,Is this a normal image?,No,CLOSED
+1632,./VQA_RAD Image Folder/synpic17848.jpg,Are the nodules well circumscribed?,Yes,CLOSED
+1633,./VQA_RAD Image Folder/synpic29219.jpg,Is this a normal image?,No,CLOSED
+1634,./VQA_RAD Image Folder/synpic23571.jpg,Is the appendix enlarged?,yes,CLOSED
+1636,./VQA_RAD Image Folder/synpic23053.jpg,Are the ribs broken?,No,CLOSED
+1638,./VQA_RAD Image Folder/synpic33422.jpg,Is there adequate inspiration?,Yes,CLOSED
+1640,./VQA_RAD Image Folder/synpic38531.jpg,Are there rib fractures present?,No,CLOSED
+1641,./VQA_RAD Image Folder/synpic32970.jpg,Is there air present under the diaphragm?,No,CLOSED
+1643,./VQA_RAD Image Folder/synpic23130.jpg,Is this image normal or abnormal?,Abnormal,CLOSED
+1644,./VQA_RAD Image Folder/synpic50943.jpg,Is there an NG tube present?,Yes,CLOSED
+1645,./VQA_RAD Image Folder/synpic45914.jpg,Is there a blood clot?,Yes,CLOSED
+1647,./VQA_RAD Image Folder/synpic41667.jpg,Is the trachea midline?,Yes,CLOSED
+1649,./VQA_RAD Image Folder/synpic46764.jpg,Is the lesion ring enhancing?,Yes,CLOSED
+1650,./VQA_RAD Image Folder/synpic39532.jpg,Is there free air under the diaphragm?,No,CLOSED
+1651,./VQA_RAD Image Folder/synpic39086.jpg,Is this patient lying supine?,Yes,CLOSED
+1652,./VQA_RAD Image Folder/synpic42245.jpg,Is the cardiac contour normal in shape?,Yes,CLOSED
+1653,./VQA_RAD Image Folder/synpic40314.jpg,Is the pancreas edematous?,Yes,CLOSED
+1655,./VQA_RAD Image Folder/synpic34449.jpg,Are there rib fractures present?,Yes,CLOSED
+1657,./VQA_RAD Image Folder/synpic30324.jpg,Is there air-fluid levels?,Yes,CLOSED
+1659,./VQA_RAD Image Folder/synpic58902.jpg,Is there a shift of midline structures?,No,CLOSED
+1660,./VQA_RAD Image Folder/synpic54802.jpg,Is the image normal?,No,CLOSED
+1663,./VQA_RAD Image Folder/synpic44865.jpg,Is there a mediastinal shift?,Yes,CLOSED
+1664,./VQA_RAD Image Folder/synpic27985.jpg,Is the contrast in the bowels or the vasculature?,In the bowels,CLOSED
+1665,./VQA_RAD Image Folder/synpic47196.jpg,Is there fat stranding?,No,CLOSED
+1668,./VQA_RAD Image Folder/synpic42805.jpg,Is there abnormal air present under the diaphragm?,No,CLOSED
+1669,./VQA_RAD Image Folder/synpic57520.jpg,Is the skull fractured?,No,CLOSED
+1673,./VQA_RAD Image Folder/synpic43648.jpg,Is the left kidney abnormal?,Yes,CLOSED
+1675,./VQA_RAD Image Folder/synpic31394.jpg,Is there a pneumothorax present?,no,CLOSED
+1676,./VQA_RAD Image Folder/synpic43433.jpg,Are there air fluid levels?,Yes,CLOSED
+1677,./VQA_RAD Image Folder/synpic16810.jpg,Is there any adenopathy?,No,CLOSED
+1680,./VQA_RAD Image Folder/synpic53816.jpg,Is there evidence of grey matter edema?,Yes,CLOSED
+1682,./VQA_RAD Image Folder/synpic27597.jpg,Is there fat in these masses?,Yes,CLOSED
+1684,./VQA_RAD Image Folder/synpic46539.jpg,Is there a fracture of the clavicle?,No,CLOSED
+1686,./VQA_RAD Image Folder/synpic37605.jpg,Is there mass effect from the lesion?,No,CLOSED
+1688,./VQA_RAD Image Folder/synpic28277.jpg,Are the kidneys in this image abnormal?,Yes,CLOSED
+1689,./VQA_RAD Image Folder/synpic53097.jpg,Is the mass enhancing?,No,CLOSED
+1690,./VQA_RAD Image Folder/synpic59126.jpg,Are the bronchial airways enlarged?,Yes,CLOSED
+1691,./VQA_RAD Image Folder/synpic47964.jpg,Is there a shift of midline structures?,Yes,CLOSED
+1693,./VQA_RAD Image Folder/synpic40272.jpg,Does the patient have a central line placed?,Yes,CLOSED
+1694,./VQA_RAD Image Folder/synpic35191.jpg,Does the L sided lesion enhance?,Yes,CLOSED
+1698,./VQA_RAD Image Folder/synpic41119.jpg,Are the findings normal?,Yes,CLOSED
+1700,./VQA_RAD Image Folder/synpic33429.jpg,Is the heart too big?,No,CLOSED
+1702,./VQA_RAD Image Folder/synpic56388.jpg,Do the ventricles have blood in them?,Yes,CLOSED
+1703,./VQA_RAD Image Folder/synpic55948.jpg,Is this a normal image?,No,CLOSED
+1704,./VQA_RAD Image Folder/synpic28180.jpg,Are the cystic and common bile ducts dilated?,Yes,CLOSED
+1705,./VQA_RAD Image Folder/synpic26925.jpg,Is the cerebellum in view?,Yes,CLOSED
+1706,./VQA_RAD Image Folder/synpic32012.jpg,Is there contrast used in the above image?,yes,CLOSED
+1708,./VQA_RAD Image Folder/synpic55583.jpg,Is there cortical atrophy?,No,CLOSED
+1709,./VQA_RAD Image Folder/synpic55464.jpg,Is there cardiomegaly?,No,CLOSED
+1710,./VQA_RAD Image Folder/synpic47974.jpg,Are the hepatic lesions ring enhancing?,No,CLOSED
+1713,./VQA_RAD Image Folder/synpic60423.jpg,Anything abnormal in this image?,No,CLOSED
+1714,./VQA_RAD Image Folder/synpic26764.jpg,Are the costophrenic angles preserved?,Yes,CLOSED
+1715,./VQA_RAD Image Folder/synpic22020.jpg,Is the gall bladder enlarged?,No,CLOSED
+1716,./VQA_RAD Image Folder/synpic42951.jpg,Is there contrast used?,no,CLOSED
+1717,./VQA_RAD Image Folder/synpic25587.jpg,Is the right diaphragm visualized?,no,CLOSED
+1719,./VQA_RAD Image Folder/synpic31232.jpg,Is the abdominal aorta enlarged?,No,CLOSED
+1720,./VQA_RAD Image Folder/synpic44995.jpg,Is there restricted diffusion?,No,CLOSED
+1721,./VQA_RAD Image Folder/synpic47020.jpg,Is there mass effect?,No,CLOSED
+1722,./VQA_RAD Image Folder/synpic53228.jpg,Is there hilar lymphadenopathy?,No,CLOSED
+1723,./VQA_RAD Image Folder/synpic51774.jpg,Is a pneumothorax present?,Yes,CLOSED
+1724,./VQA_RAD Image Folder/synpic25821.jpg,Is the gastric bubble shown on the left or right side of the patient?,Right side,CLOSED
+1725,./VQA_RAD Image Folder/synpic27142.jpg,Does this scan represent an abnormality?,No,CLOSED
+1726,./VQA_RAD Image Folder/synpic33226.jpg,Is the heart clearly visible?,No,CLOSED
+1728,./VQA_RAD Image Folder/synpic33892.jpg,Are calcifications present?,yes,CLOSED
+1729,./VQA_RAD Image Folder/synpic32084.jpg,Is there evidence of rib fracture?,No,CLOSED
+1730,./VQA_RAD Image Folder/synpic28718.jpg,Was contrast used?,yes,CLOSED
+1733,./VQA_RAD Image Folder/synpic19114.jpg,Are the findings normal?,No,CLOSED
+1735,./VQA_RAD Image Folder/synpic45610.jpg,Are there rib fractures present?,No,CLOSED
+1737,./VQA_RAD Image Folder/synpic24390.jpg,Is the trachea midline?,Yes,CLOSED
+1738,./VQA_RAD Image Folder/synpic31232.jpg,Did this patient receive IV contrast?,Yes,CLOSED
+1739,./VQA_RAD Image Folder/synpic31232.jpg,Was IV contrast given to the patient?,Yes,CLOSED
+1740,./VQA_RAD Image Folder/synpic53816.jpg,Is the CSF radiolucent or radioopaque?,Radiolucent,CLOSED
+1742,./VQA_RAD Image Folder/synpic9872.jpg,Are the ventricles larger than normal?,Yes,CLOSED
+1743,./VQA_RAD Image Folder/synpic9872.jpg,Is there enlargement of the ventricles,Yes,CLOSED
+1744,./VQA_RAD Image Folder/synpic32084.jpg,Are there multiple circumferential opacities located throughout all lung fields?,Yes,CLOSED
+1745,./VQA_RAD Image Folder/synpic32084.jpg,Does this chest x-ray show signs of diffuse opacities in both right and left lung fields?,Yes,CLOSED
+1746,./VQA_RAD Image Folder/synpic31232.jpg,Was this image taken via MRI?,no,CLOSED
+1747,./VQA_RAD Image Folder/synpic38531.jpg,"Are pleural opacities located on the left, right, or both sides of the lung?",Both,CLOSED
+1748,./VQA_RAD Image Folder/synpic38531.jpg,Are the pleural opacities bilateral or unilateral?,Bilateral,CLOSED
+1750,./VQA_RAD Image Folder/synpic40500.jpg,Is this image taken from the top slice of the brain?,No,CLOSED
+1751,./VQA_RAD Image Folder/synpic40500.jpg,Was this image taken from a superior-most section of the brain?,No,CLOSED
+1753,./VQA_RAD Image Folder/synpic39141.jpg,Was this image taken with an MRI or CT scanner?,CT,CLOSED
+1756,./VQA_RAD Image Folder/synpic41667.jpg,Can you view the colon in this image?,yes,CLOSED
+1757,./VQA_RAD Image Folder/synpic22828.jpg,Is the transverse colon in view?,yes,CLOSED
+1758,./VQA_RAD Image Folder/synpic58902.jpg,Is the CSF enhanced or non enhanced?,Non-enhanced,CLOSED
+1760,./VQA_RAD Image Folder/synpic31232.jpg,Are the air fluid levels located in colon?,yes,CLOSED
+1762,./VQA_RAD Image Folder/synpic100228.jpg,Is this an AP or PA film?,AP,CLOSED
+1765,./VQA_RAD Image Folder/synpic31232.jpg,Is the appendix non-enlarged?,Yes,CLOSED
+1766,./VQA_RAD Image Folder/synpic31232.jpg,Is the appendix normal in size?,Yes,CLOSED
+1768,./VQA_RAD Image Folder/synpic53228.jpg,Is this patient rotated?,No,CLOSED
+1769,./VQA_RAD Image Folder/synpic53228.jpg,Was the patient positioned inappropriately?,No,CLOSED
+1770,./VQA_RAD Image Folder/synpic60703.jpg,"Is this a T1 weighted, T2 weighted, or FLAIR image?",FLAIR,CLOSED
+1771,./VQA_RAD Image Folder/synpic60703.jpg,Is this MRI taken with FLAIR protocol?,Yes,CLOSED
+1772,./VQA_RAD Image Folder/synpic53816.jpg,Is this image of a saggital plane?,no,CLOSED
+1775,./VQA_RAD Image Folder/synpic32084.jpg,Is there right hemidiaphragm elevation?,Yes,CLOSED
+1776,./VQA_RAD Image Folder/synpic32084.jpg,Is the right hemidiaphragm higher than the left?,Yes,CLOSED
+1777,./VQA_RAD Image Folder/synpic42290.jpg,Is the jejunal wall enlarged?,Yes,CLOSED
+1778,./VQA_RAD Image Folder/synpic42290.jpg,Is there thickening of the jejunum,Yes,CLOSED
+1784,./VQA_RAD Image Folder/synpic22828.jpg,Is this patient in a supine position?,Yes,CLOSED
+1785,./VQA_RAD Image Folder/synpic22828.jpg,Is the patient lying supine?,Yes,CLOSED
+1786,./VQA_RAD Image Folder/synpic59126.jpg,Is the heart contour backwards?,yes,CLOSED
+1787,./VQA_RAD Image Folder/synpic59126.jpg,Is the heart contour a mirror image of normal?,yes,CLOSED
+1791,./VQA_RAD Image Folder/synpic56841.jpg,Does the left temporal lobe appear normal?,No,CLOSED
+1792,./VQA_RAD Image Folder/synpic56841.jpg,Is there a lesion in the left temporal lobe?,Yes,CLOSED
+1795,./VQA_RAD Image Folder/synpic40500.jpg,Is this an axial view of the brain?,yes,CLOSED
+1796,./VQA_RAD Image Folder/synpic58902.jpg,Is this a saggital brain section?,No,CLOSED
+1797,./VQA_RAD Image Folder/synpic58902.jpg,Is this a saggital view of the brain?,No,CLOSED
+1798,./VQA_RAD Image Folder/synpic39141.jpg,Does the liver contain at least one hypodensity?,Yes,CLOSED
+1799,./VQA_RAD Image Folder/synpic39141.jpg,Is there a hypodensity located in the liver?,Yes,CLOSED
+1802,./VQA_RAD Image Folder/synpic22828.jpg,Was this image taken by x-ray?,no,CLOSED
+1803,./VQA_RAD Image Folder/synpic32727.jpg,Is the aorta visible in this section?,Yes,CLOSED
+1804,./VQA_RAD Image Folder/synpic32727.jpg,Is the aorta in view?,Yes,CLOSED
+1805,./VQA_RAD Image Folder/synpic42290.jpg,Are the kidneys hyper attenuated?,Yes,CLOSED
+1806,./VQA_RAD Image Folder/synpic42290.jpg,Do the kidneys show a high level of contrast enhancement?,Yes,CLOSED
+1807,./VQA_RAD Image Folder/synpic22020.jpg,Are both kidneys in view?,Yes,CLOSED
+1808,./VQA_RAD Image Folder/synpic22020.jpg,Are both kidneys visible?,Yes,CLOSED
+1809,./VQA_RAD Image Folder/synpic24729.jpg,Does the appendix appear normal or abnormal?,Normal,CLOSED
+1810,./VQA_RAD Image Folder/synpic24729.jpg,Is there appendix normal or abnormal in appearance?,Normal,CLOSED
+1812,./VQA_RAD Image Folder/synpic41667.jpg,Is this a chest radiograph?,yes,CLOSED
+1813,./VQA_RAD Image Folder/synpic53228.jpg,Does the heart border appear normal?,Yes,CLOSED
+1814,./VQA_RAD Image Folder/synpic53228.jpg,Is there a normal contour of the heart?,Yes,CLOSED
+1815,./VQA_RAD Image Folder/synpic41667.jpg,Is this an AP or PA film?,PA,CLOSED
+1818,./VQA_RAD Image Folder/synpic32084.jpg,Is the heart enlarged?,No,CLOSED
+1819,./VQA_RAD Image Folder/synpic32084.jpg,Is there evidence of cardiomegaly?,No,CLOSED
+1821,./VQA_RAD Image Folder/synpic59126.jpg,Is this an AP or PA film?,PA,CLOSED
+1823,./VQA_RAD Image Folder/synpic41667.jpg,Are the ground glass opacities located more in the apex or base of the lung?,Base,CLOSED
+1837,./VQA_RAD Image Folder/synpic22020.jpg,Is there oral contrast located in the colon?,Yes,CLOSED
+1838,./VQA_RAD Image Folder/synpic22020.jpg,Is there oral contrast in the colon?,Yes,CLOSED
+1839,./VQA_RAD Image Folder/synpic56841.jpg,Is this an axial or saggital view of the brain?,Axial,CLOSED
+1841,./VQA_RAD Image Folder/synpic32727.jpg,Did this patient receive IV contrast?,Yes,CLOSED
+1842,./VQA_RAD Image Folder/synpic32727.jpg,Was this patient given IV contrast?,Yes,CLOSED
+1845,./VQA_RAD Image Folder/synpic22828.jpg,Did this patient receive IV contrast?,Yes,CLOSED
+1846,./VQA_RAD Image Folder/synpic22828.jpg,Was IV contrast given to the patient?,Yes,CLOSED
+1847,./VQA_RAD Image Folder/synpic40500.jpg,Does the CSF have high signal intensity?,Yes,CLOSED
+1848,./VQA_RAD Image Folder/synpic40500.jpg,Is there high signal intensity in the CSF?,Yes,CLOSED
+1850,./VQA_RAD Image Folder/synpic58902.jpg,"Is this a T1 weighted, T2 weighted, or FLAIR image?",FLAIR,CLOSED
+1857,./VQA_RAD Image Folder/synpic42290.jpg,Does this image use GI contrast?,Yes,CLOSED
+1858,./VQA_RAD Image Folder/synpic42290.jpg,Is this a contrast enhanced image?,Yes,CLOSED
+1863,./VQA_RAD Image Folder/synpic100228.jpg,Is there cardiomegaly?,No,CLOSED
+1864,./VQA_RAD Image Folder/synpic100228.jpg,Is the heart enlarged?,No,CLOSED
+1865,./VQA_RAD Image Folder/synpic9872.jpg,"Is this a T1 weighted, T2 weighted, or FLAIR image?",FLAIR,CLOSED
+1870,./VQA_RAD Image Folder/synpic42157.jpg,Is this a cystic or solid mass?,Cystic,CLOSED
+1871,./VQA_RAD Image Folder/synpic48714.jpg,Does this CT use IV contrast material?,No,CLOSED
+1872,./VQA_RAD Image Folder/synpic48714.jpg,Is this a contrast or non contrast CT?,non-contrast,CLOSED
+1873,./VQA_RAD Image Folder/synpic26764.jpg,Are the lungs hyperinflated?,yes,CLOSED
+1874,./VQA_RAD Image Folder/synpic26764.jpg,Is there hypoinflation or hyperinflation of the lung,Hyperinflation,CLOSED
+1875,./VQA_RAD Image Folder/synpic38531.jpg,Does the left hemidiaphragm appear flat?,Yes,CLOSED
+1876,./VQA_RAD Image Folder/synpic38531.jpg,Is there flattening of the left hemidiaphragm?,Yes,CLOSED
+1877,./VQA_RAD Image Folder/synpic32084.jpg,Is this a PA film?,yes,CLOSED
+1878,./VQA_RAD Image Folder/synpic23571.jpg,Are the small bubbles of air seen normal or abnormal?,abnormal,CLOSED
+1879,./VQA_RAD Image Folder/synpic23571.jpg,The small bubbles of air seen in the lumen are normal or abnormal?,abnormal,CLOSED
+1880,./VQA_RAD Image Folder/synpic27655.jpg,Is there any costophrenic angle blunting present?,No,CLOSED
+1881,./VQA_RAD Image Folder/synpic27655.jpg,Is there presence of any costophrenic angle blunting?,No,CLOSED
+1883,./VQA_RAD Image Folder/synpic33102.jpg,Do you see a pleural effusion?,No,CLOSED
+1884,./VQA_RAD Image Folder/synpic33102.jpg,Is there a pleural effusion present?,No,CLOSED
+1885,./VQA_RAD Image Folder/synpic60831.jpg,Are the ventricles visualized in this image?,No,CLOSED
+1886,./VQA_RAD Image Folder/synpic60831.jpg,Are you able to see the ventricles in this image?,No,CLOSED
+1900,./VQA_RAD Image Folder/synpic42951.jpg,Is this a noncontrast CT?,yes,CLOSED
+1903,./VQA_RAD Image Folder/synpic25587.jpg,Is this a pneumonia vs. pleural effusion?,pleural effusion,CLOSED
+1904,./VQA_RAD Image Folder/synpic25587.jpg,Is a pneumonia or pleural effusion seen in this image?,pleural effusion,CLOSED
+1906,./VQA_RAD Image Folder/synpic53574.jpg,Are the sulci abnormal?,No,CLOSED
+1907,./VQA_RAD Image Folder/synpic53574.jpg,Do the sulci look abnormal in this image?,No,CLOSED
+1916,./VQA_RAD Image Folder/synpic15006.jpg,Is there deviation in the trachea?,No,CLOSED
+1917,./VQA_RAD Image Folder/synpic15006.jpg,Is there tracheal deviation?,No,CLOSED
+1921,./VQA_RAD Image Folder/synpic31116.jpg,Is this a CT or an MRI?,MRI,CLOSED
+1922,./VQA_RAD Image Folder/synpic31116.jpg,Was a CT or MRI used to take the above image?,MRI,CLOSED
+1923,./VQA_RAD Image Folder/synpic60831.jpg,Is the pathology seen hyperintense or hypointense in nature?,Hyperintense,CLOSED
+1924,./VQA_RAD Image Folder/synpic60831.jpg,Is the abnormality hyperintense or hypointense?,Hyperintense,CLOSED
+1936,./VQA_RAD Image Folder/synpic33102.jpg,Do you see cardiomegaly?,No,CLOSED
+1937,./VQA_RAD Image Folder/synpic33102.jpg,Is cardiomegaly present?,No,CLOSED
+1938,./VQA_RAD Image Folder/synpic26697.jpg,Is this an axial plane image?,yes,CLOSED
+1941,./VQA_RAD Image Folder/synpic33102.jpg,Is this a KUB film?,no,CLOSED
+1942,./VQA_RAD Image Folder/synpic42951.jpg,Is a noncontrast CT the first imaging test for a suspected brain bleed?,yes,CLOSED
+1944,./VQA_RAD Image Folder/synpic15006.jpg,Is the heart size abnormal?,Yes,CLOSED
+1945,./VQA_RAD Image Folder/synpic31928.jpg,Are the ventricles an abnormal size?,no,CLOSED
+1946,./VQA_RAD Image Folder/synpic31928.jpg,Is the size of the ventricles abnormal?,no,CLOSED
+1947,./VQA_RAD Image Folder/synpic25587.jpg,Is there any tracheal deviation present?,No,CLOSED
+1948,./VQA_RAD Image Folder/synpic25587.jpg,Is the trachea deviated in this image?,No,CLOSED
+1955,./VQA_RAD Image Folder/synpic32012.jpg,Are there any abnormalities seen in the spleen?,No,CLOSED
+1961,./VQA_RAD Image Folder/synpic15006.jpg,Are there pleural effusions present?,No,CLOSED
+1962,./VQA_RAD Image Folder/synpic15006.jpg,Is there presence of pleural effusions in this patient?,No,CLOSED
+1967,./VQA_RAD Image Folder/synpic47191.jpg,Is this an MRI image?,no,CLOSED
+1970,./VQA_RAD Image Folder/synpic15006.jpg,Is this film taken AP?,no,CLOSED
+1971,./VQA_RAD Image Folder/synpic45039.jpg,Are there any abnormalities in the kidneys?,No,CLOSED
+1972,./VQA_RAD Image Folder/synpic45039.jpg,Notice any abnormality in the kidneys?,No,CLOSED
+1975,./VQA_RAD Image Folder/synpic33102.jpg,Is this a plain film xray?,yes,CLOSED
+1976,./VQA_RAD Image Folder/synpic676.jpg,Are the costophrenic angles blunted?,No,CLOSED
+1977,./VQA_RAD Image Folder/synpic676.jpg,Is there any blunting of the costophrenic angle(s)?,No,CLOSED
+1986,./VQA_RAD Image Folder/synpic27655.jpg,Any tracheal deviation present?,No,CLOSED
+1987,./VQA_RAD Image Folder/synpic27655.jpg,Is there any presence of tracheal deviation?,No,CLOSED
+1992,./VQA_RAD Image Folder/synpic26697.jpg,Is this image a CT or MRI image?,CT,CLOSED
+1993,./VQA_RAD Image Folder/synpic47191.jpg,Is the GI tract is highlighted by contrast?,yes,CLOSED
+1994,./VQA_RAD Image Folder/synpic15006.jpg,Is this a special kind of X-ray?,No,CLOSED
+1997,./VQA_RAD Image Folder/synpic676.jpg,Do you see cardiomegaly?,No,CLOSED
+1998,./VQA_RAD Image Folder/synpic676.jpg,Is there cardiomegaly present?,No,CLOSED
+2001,./VQA_RAD Image Folder/synpic31928.jpg,Is this a sagittal plane image?,no,CLOSED
+2006,./VQA_RAD Image Folder/synpic16174.jpg,Is there evidence of left lung field hyperinflation?,Yes,CLOSED
+2007,./VQA_RAD Image Folder/synpic16174.jpg,Has the left lung collapsed?,Yes,CLOSED
+2008,./VQA_RAD Image Folder/synpic50962.jpg,Is the grey/white matter border well differentiated?,Yes,CLOSED
+2009,./VQA_RAD Image Folder/synpic51212.jpg,Is there blurring of the grey-white matter junction?,No,CLOSED
+2010,./VQA_RAD Image Folder/synpic22286.jpg,Does the pancreatic head appear enlarged?,Yes,CLOSED
+2011,./VQA_RAD Image Folder/synpic22286.jpg,Is the size of the pancreatic head large?,Yes,CLOSED
+2012,./VQA_RAD Image Folder/synpic52767.jpg,Is there evidence of mediastinal shift?,No,CLOSED
+2013,./VQA_RAD Image Folder/synpic52767.jpg,Is there a midline shift?,No,CLOSED
+2014,./VQA_RAD Image Folder/synpic33422.jpg,Is there evidence of hilar enlargement?,No,CLOSED
+2015,./VQA_RAD Image Folder/synpic33422.jpg,Is there increased lung markings near the hilum?,No,CLOSED
+2016,./VQA_RAD Image Folder/synpic26158.jpg,Is the mass compressing the inferior vena cava?,no,CLOSED
+2017,./VQA_RAD Image Folder/synpic26158.jpg,Is the inferior vena cava compressed by the tumor?,no,CLOSED
+2018,./VQA_RAD Image Folder/synpic33889.jpg,Are the kidneys normal?,yes,CLOSED
+2019,./VQA_RAD Image Folder/synpic33889.jpg,Are these normal looking kidneys?,yes,CLOSED
+2024,./VQA_RAD Image Folder/synpic18461.jpg,Is the right costophrenic angle sharp?,no,CLOSED
+2025,./VQA_RAD Image Folder/synpic18461.jpg,Is the right costophrenic angle easily visualized?,no,CLOSED
+2026,./VQA_RAD Image Folder/synpic55948.jpg,Are the ventricles symmetrical?,No,CLOSED
+2027,./VQA_RAD Image Folder/synpic55948.jpg,Are the ventricles the same size?,No,CLOSED
+2033,./VQA_RAD Image Folder/synpic19782.jpg,Is free air present under the patient's left or right hemidiaphragm?,Right,CLOSED
+2034,./VQA_RAD Image Folder/synpic34836.jpg,Are any ventricles visualized on this image?,Yes,CLOSED
+2035,./VQA_RAD Image Folder/synpic34836.jpg,Can you see ventricles?,Yes,CLOSED
+2036,./VQA_RAD Image Folder/synpic21604.jpg,Are there any other organs visualized in this image?,YES,CLOSED
+2040,./VQA_RAD Image Folder/synpic33689.jpg,Are both kidneys visualized?,Yes,CLOSED
+2041,./VQA_RAD Image Folder/synpic33689.jpg,Can you see both kidneys in this image?,Yes,CLOSED
+2042,./VQA_RAD Image Folder/synpic33689.jpg,Is there evidence of calcification in the pancreas?,No,CLOSED
+2043,./VQA_RAD Image Folder/synpic33689.jpg,Is the pancreas calcified?,No,CLOSED
+2060,./VQA_RAD Image Folder/synpic51774.jpg,Is the heart displaced?,No,CLOSED
+2061,./VQA_RAD Image Folder/synpic51774.jpg,Is the heart in the wrong position?,No,CLOSED
+2068,./VQA_RAD Image Folder/synpic31248.jpg,Is there hyperinflation of the lung(s)?,No,CLOSED
+2069,./VQA_RAD Image Folder/synpic31248.jpg,Are the lungs increased in size?,No,CLOSED
+2070,./VQA_RAD Image Folder/synpic30215.jpg,Is there an aortic aneurysm?,no,CLOSED
+2071,./VQA_RAD Image Folder/synpic30215.jpg,Can an aortic aneurysm be appreciated?,no,CLOSED
+2074,./VQA_RAD Image Folder/synpic40096.jpg,Is mass effect obvious?,Yes,CLOSED
+2075,./VQA_RAD Image Folder/synpic40096.jpg,Does there seem to be a mass effect?,Yes,CLOSED
+2078,./VQA_RAD Image Folder/synpic16810.jpg,Is there a midline shift?,No,CLOSED
+2079,./VQA_RAD Image Folder/synpic16810.jpg,Is the trachea shifted?,No,CLOSED
+2084,./VQA_RAD Image Folder/synpic25758.jpg,Is the vertebra fractured?,No,CLOSED
+2085,./VQA_RAD Image Folder/synpic25758.jpg,Is there a vertebral fracture?,No,CLOSED
+2087,./VQA_RAD Image Folder/synpic51774.jpg,Is the trachea deviated to the right or left?,Left,CLOSED
+2088,./VQA_RAD Image Folder/synpic38263.jpg,Do you suspect vascular process or a genetic process?,genetic,CLOSED
+2089,./VQA_RAD Image Folder/synpic38263.jpg,Is the etiology genetic or vascular?,Vascular,CLOSED
+2092,./VQA_RAD Image Folder/synpic38630.jpg,can this patient be managed with medical therapy alone?,No,CLOSED
+2093,./VQA_RAD Image Folder/synpic38630.jpg,Will medical therapy be enough?,Yes,CLOSED
+2098,./VQA_RAD Image Folder/synpic44995.jpg,Is this a vascular lesion,Yes,CLOSED
+2099,./VQA_RAD Image Folder/synpic44995.jpg,Does this lesion involve the vascular system?,Yes,CLOSED
+2102,./VQA_RAD Image Folder/synpic32108.jpg,is there wall enhancement of the GB?,Yes,CLOSED
+2103,./VQA_RAD Image Folder/synpic32108.jpg,Is the gallbladder wall enhanced by contrast?,Yes,CLOSED
+2104,./VQA_RAD Image Folder/synpic55464.jpg,Are the lymph nodes enlarged,yes,CLOSED
+2105,./VQA_RAD Image Folder/synpic55464.jpg,Is there hilar lymphadenopathy?,yes,CLOSED
+2108,./VQA_RAD Image Folder/synpic23989.jpg,Is this a tension pneumothorax?,No,CLOSED
+2109,./VQA_RAD Image Folder/synpic23989.jpg,Does this image show a tension pneumothorax?,No,CLOSED
+2114,./VQA_RAD Image Folder/synpic51926.jpg,Is there a pancreatic pseudocsyst?,No,CLOSED
+2115,./VQA_RAD Image Folder/synpic51926.jpg,Is there a pseudocyst in the pancreas?,No,CLOSED
+2116,./VQA_RAD Image Folder/synpic23989.jpg,is there tracheal deviation?,no,CLOSED
+2117,./VQA_RAD Image Folder/synpic23989.jpg,Is the trachea deviated?,no,CLOSED
+2126,./VQA_RAD Image Folder/synpic19114.jpg,Would you expect pleural plaques on other pleural surfaces vs just the hemithoraces?,Not sure,CLOSED
+2127,./VQA_RAD Image Folder/synpic19114.jpg,Do you expect the patient to have plaques on other pleura as well?,Maybe,CLOSED
+2140,./VQA_RAD Image Folder/synpic52732.jpg,Is gray or white matter highlighted in this image?,Gray matter,CLOSED
+2141,./VQA_RAD Image Folder/synpic52732.jpg,"Which is highlighted in this image, white or gray matter?",Gray matter,CLOSED
+2144,./VQA_RAD Image Folder/synpic59131.jpg,Do the two findings have the same etiology?,yes,CLOSED
+2145,./VQA_RAD Image Folder/synpic59131.jpg,Is there a unified process?,No,CLOSED
+2148,./VQA_RAD Image Folder/synpic19114.jpg,Are there any abnormalities with the shape of the aortic arch?,No,CLOSED
+2149,./VQA_RAD Image Folder/synpic19114.jpg,Is the aortic arch shape abnormal?,No,CLOSED
+2166,./VQA_RAD Image Folder/synpic18896.jpg,Is the patient's heart enlarged?,No,CLOSED
+2167,./VQA_RAD Image Folder/synpic18896.jpg,Does the heart look enlarged?,No,CLOSED
+2168,./VQA_RAD Image Folder/synpic23631.jpg,Is there any bleeding in this patient's brain?,No,CLOSED
+2169,./VQA_RAD Image Folder/synpic23631.jpg,Is there bleeding present in this patient's brain?,No,CLOSED
+2176,./VQA_RAD Image Folder/synpic24248.jpg,Does the patient have ascites?,yes,CLOSED
+2177,./VQA_RAD Image Folder/synpic24248.jpg,Is there ascites present?,yes,CLOSED
+2180,./VQA_RAD Image Folder/synpic20375.jpg,Can gray-white differentiation be well assessed with this image?,No,CLOSED
+2181,./VQA_RAD Image Folder/synpic20375.jpg,Is there significant difference between gray and white matter here?,Yes,CLOSED
+2184,./VQA_RAD Image Folder/synpic56116.jpg,Is the occipital lobe visible in this image?,No,CLOSED
+2185,./VQA_RAD Image Folder/synpic56116.jpg,Is the occipital lobe present?,No,CLOSED
+2186,./VQA_RAD Image Folder/synpic57237.jpg,Is there infiltrate in the sinuses?,No,CLOSED
+2187,./VQA_RAD Image Folder/synpic57237.jpg,Are the sinuses abnormal?,No,CLOSED
+2196,./VQA_RAD Image Folder/synpic57237.jpg,Is cerebral cortex present in this image?,No,CLOSED
+2197,./VQA_RAD Image Folder/synpic57237.jpg,Can the cerebral cortex be visualized at this level?,No,CLOSED
+2198,./VQA_RAD Image Folder/synpic33331.jpg,Is the hyperinflation unilateral or bilateral?,bilateral,CLOSED
+2199,./VQA_RAD Image Folder/synpic33331.jpg,Is the lung hyperinflated on one or both sides?,both sides,CLOSED
+2200,./VQA_RAD Image Folder/synpic26413.jpg,Are the lines seen on the exterior or interior of the patient?,Exterior,CLOSED
+2201,./VQA_RAD Image Folder/synpic26413.jpg,Are the lines in the image inside or outside of the patient?,Outside,CLOSED
+2210,./VQA_RAD Image Folder/synpic19232.jpg,Are the lungs clear?,No,CLOSED
+2211,./VQA_RAD Image Folder/synpic19232.jpg,Are there lungs free of consolidation?,Yes,CLOSED
+2212,./VQA_RAD Image Folder/synpic23008.jpg,Is there fat stranding?,No,CLOSED
+2213,./VQA_RAD Image Folder/synpic23008.jpg,Is fat stranding present?,No,CLOSED
+2214,./VQA_RAD Image Folder/synpic12210.jpg,Do the lungs appear hyperinflated?,Yes,CLOSED
+2215,./VQA_RAD Image Folder/synpic12210.jpg,Is hyperinflation depicted?,Yes,CLOSED
+2224,./VQA_RAD Image Folder/synpic23008.jpg,Is the bowel distended?,No,CLOSED
+2225,./VQA_RAD Image Folder/synpic23008.jpg,Is bowel distension present?,No,CLOSED
+2226,./VQA_RAD Image Folder/synpic42210.jpg,Is the cardiac silhouette enlarged?,Yes,CLOSED
+2227,./VQA_RAD Image Folder/synpic42210.jpg,Is cardiomegaly present?,Yes,CLOSED
+2228,./VQA_RAD Image Folder/synpic28718.jpg,Is there fat stranding present?,No,CLOSED
+2229,./VQA_RAD Image Folder/synpic28718.jpg,Is fat stranding depicted in this image?,No,CLOSED
+2232,./VQA_RAD Image Folder/synpic32981.jpg,Is the mass in the liver regular or irregular in contour?,Irregular,CLOSED
+2236,./VQA_RAD Image Folder/synpic53816.jpg,Is there a midline shift?,No,CLOSED
+2237,./VQA_RAD Image Folder/synpic53816.jpg,Is there structural deviation from the midline?,No,CLOSED
+2238,./VQA_RAD Image Folder/synpic26764.jpg,Is the circular opacity (located in the middle of this image) found on top of the patient or within the patient?,On top of the patient,CLOSED
+2239,./VQA_RAD Image Folder/synpic26764.jpg,Is the opacity located in the middle of the image inside the patient or superficial to the patient's skin?, superficial to the patient's skin,CLOSED
+2240,./VQA_RAD Image Folder/synpic38531.jpg,Is there decreased aeration at the apex?,Yes,CLOSED
+2241,./VQA_RAD Image Folder/synpic38531.jpg,Is the apical aeration normal or decreased?,Normal,CLOSED
+2242,./VQA_RAD Image Folder/synpic56841.jpg,"Is this a T1 weighted, T2 weighted, or FLAIR image?",FLAIR,CLOSED
+2243,./VQA_RAD Image Folder/synpic56841.jpg,"Is this image modality T1, T2, or FLAIR?",FLAIR,CLOSED
+2244,./VQA_RAD Image Folder/synpic26764.jpg,Is this a PA film?,Yes,CLOSED
+2245,./VQA_RAD Image Folder/synpic26764.jpg,Is this film taken in a PA modality?,Yes,CLOSED
